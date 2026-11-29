@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;font:14px system-ui,-apple-system,sans-serif}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<title>The purchasing-power limit</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one measured column; figures break out full width; data in a mono face. */
+:root{
+  --bg:#f2f3f5; --surface:#ffffff; --surface2:#e9ebee; --ink:#14171c; --muted:#596270;
+  --line:#d3d7dd; --accent:#2b4a7d; --wpls:#2f6f8f; --sun:#9a6b16; --pol:#8a3566;
+  --hot:#b03a1d; --ok:#2f6b4f;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,Segoe UI,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101318; --surface:#171b21; --surface2:#1e232b; --ink:#e7eaee; --muted:#98a2b1;
+  --line:#2b313a; --accent:#8fb3e6; --wpls:#6fb3d2; --sun:#d8a94a; --pol:#d886b4;
+  --hot:#e8714c; --ok:#6cc39a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101318; --surface:#171b21; --surface2:#1e232b; --ink:#e7eaee; --muted:#98a2b1;
+  --line:#2b313a; --accent:#8fb3e6; --wpls:#6fb3d2; --sun:#d8a94a; --pol:#d886b4;
+  --hot:#e8714c; --ok:#6cc39a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:clamp(28px,5vw,56px)}
+.prose{max-width:68ch}
+h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.1;margin:0 0 .5rem;font-weight:600;
+  letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.1rem,2vw,1.35rem);font-weight:600;letter-spacing:-.01em;margin:2.6rem 0 .6rem;
+  text-wrap:balance}
+h3{font-size:1rem;font-weight:600;margin:1.8rem 0 .4rem}
+p{margin:.65rem 0}
+.lede{font-size:1.06rem;color:var(--muted);max-width:62ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin:0 0 .9rem}
+.meta{font-family:var(--mono);font-size:.74rem;color:var(--muted);display:flex;flex-wrap:wrap;
+  gap:.35rem 1.1rem;margin:1.1rem 0 0;padding-top:.9rem;border-top:1px solid var(--line)}
+.verdict{margin:2rem 0 0;padding:1rem 1.1rem;border-left:3px solid var(--hot);
+  background:var(--surface);border-radius:0 6px 6px 0}
+.verdict p{margin:.3rem 0}
+.verdict strong{font-weight:600}
+figure{margin:1.6rem 0 1.9rem}
+figcaption{font-size:.82rem;color:var(--muted);margin-top:.55rem;max-width:72ch}
+.chart{display:block;max-width:100%;height:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:6px}
+.chart .grid,.chart .gridv{stroke:var(--line);stroke-width:1}
+.chart .gridv{stroke-dasharray:2 4}
+.chart .ref{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3}
+.chart text{font-family:var(--mono);fill:var(--muted)}
+.chart .ytick,.chart .xtick{font-size:10px}
+.chart .ytick{text-anchor:end}
+.chart .xtick{text-anchor:middle}
+.chart .axlab{font-size:10px}
+.chart .ln{stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.chart .c-wpls{stroke:var(--wpls)} .chart .c-sun{stroke:var(--sun)} .chart .c-pol{stroke:var(--pol)}
+.chart .band{fill:var(--surface2)}
+.chart .bandlab{font-size:9.5px}
+.chart .mk{fill:var(--sun)}
+.chart .mklab{font-size:10px;fill:var(--ink)}
+.chart .bar.b-hot{fill:var(--hot)} .chart .bar.b-cool{fill:var(--wpls)}
+.chart .barlab{font-size:11px;fill:var(--ink)}
+.chart .barval{font-size:11px;fill:var(--ink);font-weight:500}
+.chart .barnote,.chart .reflab{font-size:9.5px}
+.legend{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-family:var(--mono);font-size:.74rem;
+  color:var(--muted);margin-top:.5rem}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.swatch{width:14px;height:2px;display:inline-block}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface);
+  margin:1.1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.8rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:.5rem .7rem;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;font-size:.72rem;letter-spacing:.03em;color:var(--muted);text-transform:uppercase}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:11rem}
+td{font-family:var(--mono)}
+tr:last-child td{border-bottom:none}
+.num-neg{color:var(--hot)} .num-pos{color:var(--ok)} .dim{color:var(--muted)}
+ul{margin:.6rem 0 .6rem 1.1rem;padding:0} li{margin:.3rem 0}
+code{font-family:var(--mono);font-size:.86em;background:var(--surface2);padding:.08em .32em;
+  border-radius:3px}
+.note{font-size:.84rem;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(208px,1fr));gap:.8rem;margin:1.2rem 0}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.8rem .9rem}
+.kpi .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--muted)}
+.kpi .v{font-family:var(--mono);font-size:1.3rem;font-weight:500;margin:.2rem 0 .1rem;
+  letter-spacing:-.01em}
+.kpi .s{font-size:.78rem;color:var(--muted)}
+@media (max-width:540px){th:first-child,td:first-child{min-width:9rem}}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+<p class="eyebrow">SunPLS research &middot; note &middot; 29 November 2026</p>
+<h1>What bounds purchasing-power preservation, and what does not</h1>
+<p class="lede prose">A reply to the architect's question: is the loss we measured a limit of the
+current index and controller, or a limit of the approach? Both &mdash; and the two can now be told
+apart and sized. Every figure here is recomputed from the same pinned chain data as the
+<a href="backtest-report.html">purchasing-power backtest</a>. No deployed contract was changed.</p>
+
+<div class="grid2">
+<div class="kpi"><div class="k">V4 benefit, real cadence</div><div class="v">+0.0000%</div><div class="s">141 of 141 decision epochs skipped; the controller never stepped</div></div>
+<div class="kpi"><div class="k">the whole budget</div><div class="v">+15.4%</div><div class="s">how far R may ever rise from a 150% mint before holders may redeem against vaults &mdash; once, not per year</div></div>
+<div class="kpi"><div class="k">sustainable indexation</div><div class="v">1.4&ndash;2.9%/yr</div><div class="s">that budget spread over 10 and 5 years, with the stability fee at zero</div></div>
+<div class="kpi"><div class="k">what retail gas did</div><div class="v">+51.6%/yr</div><div class="s">robust reading of the retail basket drift, annualised</div></div>
+</div>
+<div class="verdict prose">
+<p><strong>The holder's purchasing power cannot be preserved by moving R, because moving R does not create
+purchasing power &mdash; it transfers collateral from borrowers to holders, and that collateral is a
+stock.</strong></p>
+<p>CR = C / (D &middot; R). Debt is denominated in SunPLS, so every 1% added to R subtracts 1% from every
+borrower's collateral ratio. From a mint at the 150% floor the entire budget is <strong>+15.4%</strong>
+before holders may begin redeeming against vaults and <strong>+36.4%</strong> before liquidation &mdash;
+spent once, never replenished unless borrowers add collateral. The retail basket moved
+<strong>+17.3%</strong> in 140 days on a robust reading. The budget is smaller than the move it would have
+had to answer, and the gap is not a tuning problem.</p>
+<p>What <em>is</em> a design problem, and is now measured: the deployed filter reads gas at
+<strong>2.630x</strong> its launch value when every robust measure of gas says
+<strong>1.09&ndash;1.28x</strong>. A per-call EMA permanently capitalises transients into a permanent claim
+on borrowers. Most of the index's +28.9% is that artifact, not the economy.</p>
+</div>
+<h2>1. V4 did not beat holding WPLS</h2>
+<div class="prose"><p>This has to be settled first, because the question "how do we close the remaining gap" assumes a gap was closed. At the <strong>real</strong> update cadence the controller takes <strong>zero</strong> steps in all 141 decision epochs: the three-epoch confirmation gate is never satisfied by the actual observation stream, so the hypothetical series is identical to actual SunPLS. The favourable number comes from one scenario that stacks two assumptions &mdash; a keeper that did not exist, and a market price that follows R immediately.</p></div>
+<div class="tablewrap"><table><thead><tr><th>position</th><th>purchasing power, final</th><th>at its worst</th><th>R moved</th><th>controller steps</th></tr></thead><tbody>
+<tr><td>hold WPLS</td><td class="num-neg">-24.42%</td><td class="num-neg">-94.45%</td><td class='dim'>&mdash;</td><td class='dim'>&mdash;</td></tr>
+<tr><td>hold actual SunPLS</td><td class="num-neg">-24.39%</td><td class="num-neg">-94.44%</td><td class='dim'>&mdash;</td><td class='dim'>&mdash;</td></tr>
+<tr><td>V4 controller, <strong>real cadence</strong></td><td class="num-neg">-24.39%</td><td class="num-neg">-94.44%</td><td>+0.0000%</td><td>0</td></tr>
+<tr><td>V4 controller, keeper cadence + immediate P&rarr;R</td><td class="num-neg">-17.59%</td><td class="num-neg">-94.08%</td><td>+9.00%</td><td>103</td></tr>
+<tr><td>V4 controller, keeper cadence + <strong>no</strong> P&rarr;R tracking</td><td class="num-neg">-24.39%</td><td class="num-neg">-94.44%</td><td>+9.00%</td><td>103</td></tr>
+</tbody></table></div>
+<p class="note">Paths indexed to their own entry, retail basket, hourly oracle, daily decisions, confirmations required to be consecutive and fresh. The full +6.80 pp of benefit is the immediate-tracking assumption: with no tracking it is +0.00 pp, and at the worst point even the best case is worth 0.37 pp of a 94% drawdown. Meanwhile the SunPLS/WPLS pair has moved once in 140 days, so immediate tracking is not a conservative assumption but an unsupported one.</p>
+<h2>2. Why the limit is an identity, not a parameter</h2>
+<div class="prose">
+<p>Holder purchasing power is R divided by the basket's cost in WPLS. Preserving it requires R to rise
+exactly as the basket rises. Borrower liabilities in WPLS are D &middot; R. So the mechanism that protects
+the holder is the mechanism that dilutes the borrower, one for one, and the protocol is not a source of
+real resources &mdash; it is a ledger that decides who holds them.</p>
+<p>That makes the capacity to preserve purchasing power equal to the collateral surplus, which is a
+<strong>stock</strong>. The 0.25%/day limit bounds the <em>rate</em> at which the stock is spent and says
+nothing about its size. Worse, the stability fee draws on the same stock: CR decays at (fee + indexation),
+so the two compete, and at <code>MAX_RATE</code> 30%/yr the fee alone exhausts the redemption budget in
+under six months. You cannot fund indexation out of the fee, because charging it costs exactly
+what paying it buys.</p>
+</div>
+<div class="tablewrap"><table><thead><tr><th>starting point</th><th>to the 130% redemption zone</th><th>to 110% liquidation</th><th>as a rate over 5 yr</th><th>over 10 yr</th></tr></thead><tbody>
+<tr><td>measured system CR (154.56%)</td><td>+18.9%</td><td>+40.5%</td><td>3.52%/yr</td><td>1.75%/yr</td></tr>
+<tr><td>fresh mint at the 150% floor (150.00%)</td><td>+15.4%</td><td>+36.4%</td><td>2.90%/yr</td><td>1.44%/yr</td></tr>
+</tbody></table></div>
+<p class="note">Thresholds read from <code>SunPLS_Vault_RAI.sol</code>: <code>MIN_CR_BPS</code> 15000, <code>REDEEM_CR_BPS</code> 13000, <code>LIQ_CR_BPS</code> 11000. The measured system CR held between 154.52% and 154.56% across all 136 protocol samples. Rates assume the stability fee is zero throughout.</p>
+<h3>What each move would have cost a vault minted at the floor</h3>
+<div class="tablewrap"><table><thead><tr><th>if R had fully defended&hellip;</th><th>factor</th><th>CR afterwards</th><th>outcome</th></tr></thead><tbody>
+<tr><td>the V4 accepted index, as it ended</td><td>1.289x</td><td>116.36%</td><td>redeemable</td></tr>
+<tr><td>the retail basket, robust drift (14-day medians)</td><td>1.173x</td><td>127.88%</td><td>redeemable</td></tr>
+<tr><td>the retail basket, endpoint to endpoint</td><td>1.323x</td><td>113.38%</td><td>redeemable</td></tr>
+<tr><td>the retail basket at its 15 October peak</td><td>14.900x</td><td>10.07%</td><td class="num-neg">insolvent</td></tr>
+<tr><td>whatever 0.25%/day permits over 140 days</td><td>1.418x</td><td>105.75%</td><td class="num-neg">liquidated</td></tr>
+</tbody></table></div>
+<p class="note">The last row is a property of the limit, not of this history: the target-seeking form bounds R by the index, so this index path could not have reached it. It is listed because the limit as written would not have stopped an index that did &mdash; a 0.25%/day cap compounds to +41.8% over 140 days, which is past the point where every floor-minted vault is liquidatable. A rate limit is not a solvency limit.</p>
+<h2>3. What is design and not destiny: the filter, not the weights</h2>
+<div class="prose">
+<p>The index's <em>structure</em> &mdash; what it measures &mdash; is not the problem. Its gas
+<em>input</em> is. V4 feeds <code>block.basefee</code> at the poke block into an EMA that takes 10% per
+<code>update()</code> call, and on PulseChain single blocks reach 501x the launch baseline. A filter with
+per-call memory and point-sampled input does not average a spike away; it capitalises it, and keeps it.</p>
+</div>
+<div class="tablewrap"><table><thead><tr><th>measure of gas, against V4's <code>initialGasPrice</code></th><th>reading</th></tr></thead><tbody>
+<tr><td>median basefee over all 1,167,663 blocks</td><td>1.103x</td></tr>
+<tr><td>30-day trailing median, at the end of the window</td><td>1.087x</td></tr>
+<tr><td>7-day trailing median, at the end of the window</td><td>1.280x</td></tr>
+<tr><td>99th percentile of single blocks</td><td class="num-neg">9.700x</td></tr>
+<tr><td>the deployed 10%-per-call EMA, after 87 pokes</td><td class="num-neg">2.630x</td></tr>
+<tr><td>worst single block</td><td class="num-neg">501x</td></tr>
+</tbody></table></div>
+<div class="prose"><p>Two and a half times the robust level, carried permanently, is the difference between measuring an economy and inventing an obligation. It also resolves a question the backtest left open: whether the index's +28.9% was real drift the median discards, or spike residue the EMA capitalises. It is mostly the latter.</p></div>
+<h3>The peak matters as much as the endpoint</h3>
+<div class="prose"><p>The endpoint is what the holder keeps; the <em>peak</em> is the largest claim the policy would have placed on borrowers along the way. Measured across all six cadences, under five filters fed the same chain history:</p></div>
+<div class="tablewrap"><table><thead><tr><th>gas input to the index</th><th>index spread across cadences</th><th>gas-leg spread</th><th>worst peak index</th><th>floor-mint CR at that peak</th></tr></thead><tbody>
+<tr><td>deployed, 10% per update() call</td><td>0.1354</td><td>20.0776</td><td>1.5387</td><td class='num-neg'>97.48%</td></tr>
+<tr><td>time EMA, matched 10.64-day half-life</td><td>0.3208</td><td>8.3714</td><td>1.7631</td><td class='num-neg'>85.08%</td></tr>
+<tr><td>block-mean input (the report's fix)</td><td>0.0130</td><td>0.0441</td><td>1.7844</td><td class='num-neg'>84.06%</td></tr>
+<tr><td>trailing median, 7-day window</td><td>0.0410</td><td>0.0625</td><td>1.2538</td><td class=''>119.63%</td></tr>
+<tr><td>trailing median, 30-day window</td><td>0.0095</td><td>0.0221</td><td>1.1744</td><td class=''>127.72%</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>This corrects something implied by the published report. The <strong>block-mean input</strong> does
+collapse schedule dependence &mdash; 0.1354 to 0.0130, as reported &mdash; but a mean is not robust, so it
+drags the 501x block in and leaves the peak obligation <em>worse</em> than the deployed filter
+(84.06% CR against 97.48%). Both are insolvent. Only a <strong>median</strong> fixes both: a 30-day
+trailing median cuts schedule dependence 14x <em>and</em> keeps the worst peak at 127.72% CR &mdash;
+inside the redemption zone, but solvent.</p>
+<p>The practical caveat is real: a 30-day median is not computable on-chain the way
+<code>block.basefee</code> is. What the result argues for is a <em>robust</em> statistic, by whatever
+construction fits the gas budget &mdash; stored daily samples with a median over them, or winsorising each
+observation before it enters the EMA. It argues against feeding one block's basefee into per-call memory,
+which is what is deployed.</p>
+</div>
+<h2>4. The solvency bound, measured</h2>
+<div class="prose"><p>The bound is one line of policy: at each decision, cap the upward step at log(CR / floor) as well as by the rate limit, and freeze rather than step when there is no headroom left. The floor used here is 136.50% &mdash; the 130% redemption threshold with a 5% buffer. The same index path, the same clock, the same health regime; the only difference is whether the controller is allowed to price what a step costs.</p></div>
+<div class="tablewrap"><table><thead><tr><th>controller</th><th>bound</th><th>R, final</th><th>R, peak</th><th>lowest CR reached</th><th>steps shortened</th><th>steps refused</th><th>holder PP, final</th></tr></thead><tbody>
+<tr><td>deployed-style: k=0.5, 0.25%/day</td><td>off</td><td>+9.00%</td><td>+10.09%</td><td class=''>140.39%</td><td>0</td><td>0</td><td class="num-neg">-29.32%</td></tr>
+<tr><td>deployed-style: k=0.5, 0.25%/day</td><td>on</td><td>+9.00%</td><td>+10.09%</td><td class=''>140.39%</td><td>0</td><td>0</td><td class="num-neg">-29.32%</td></tr>
+<tr><td>aggressive: k=1.0, 2%/day</td><td>off</td><td>+11.15%</td><td>+25.27%</td><td class='num-neg'>123.39%</td><td>0</td><td>0</td><td class="num-neg">-27.80%</td></tr>
+<tr><td>aggressive: k=1.0, 2%/day</td><td>on</td><td>+11.15%</td><td>+13.23%</td><td class=''>136.50%</td><td>2</td><td>13</td><td class="num-neg">-27.80%</td></tr>
+<tr><td>full tracking: k=1.0, no rate cap</td><td>off</td><td>+12.70%</td><td>+33.93%</td><td class='num-neg'>115.41%</td><td>0</td><td>0</td><td class="num-neg">-26.70%</td></tr>
+<tr><td>full tracking: k=1.0, no rate cap</td><td>on</td><td>+12.70%</td><td>+13.23%</td><td class=''>136.50%</td><td>4</td><td>22</td><td class="num-neg">-26.70%</td></tr>
+</tbody></table></div>
+<div class="prose">
+<p>Read the last two columns together. Without the bound, an aggressive controller fed this same index
+takes the system to <strong>123.39%</strong> CR and full tracking takes it to <strong>115.41%</strong>
+&mdash; both inside the zone where holders may redeem against vaults. With the bound, neither goes below
+the 136.50% floor. And the holder's final purchasing power is <strong>identical in every pair</strong>:
+the overshoot was transient and was given back, so in this window the bound removed the solvency excursion
+at no cost to the holder at all.</p>
+<p>It did not bind on the deployed-style settings, which peaked at +10.09% and never came close. That is
+the point: it is insurance against the parameter choices and the index paths we did not test, which is
+precisely where a rate-only limit offers nothing.</p>
+</div>
+<h2>5. Where the research should go</h2>
+<div class="prose">
+<p>The vision survives if the promise is resized to one the collateral can keep. Hayek's argument was that
+a competing currency earns trust by demonstrated stability &mdash; a small promise kept is worth more than
+a large one broken, and a unit that liquidates its own borrowers defending a gas spike has broken both
+sides at once.</p>
+<ol>
+<li><strong>Decide whose purchasing power, and bound it by what is defensible.</strong> Over the same 140
+days the three baskets moved +32.3% (retail), +4.1% (treasury) and +0.4% (whale). The retail basket is
+93&ndash;95% gas. Blockspace is priced in PLS by demand for the chain itself and no PulseChain asset
+appreciates with it &mdash; if anything WPLS falls during congestion. There is no internal counterparty
+for a gas hedge, so a WPLS-collateralised unit should say plainly that it does not cover blockspace, and
+preserve purchasing power over the tradeable economy instead.</li>
+<li><strong>Replace the gas input with a robust statistic</strong> before touching anything else. It is
+the one change measured to improve both schedule dependence and borrower risk, and it shrinks the
+obligation because it never chases a spike that reverts.</li>
+<li><strong>Make the obligation solvency-bounded in the contract</strong>, so "no unsustainable obligation
+for borrowers" is arithmetic rather than hope.</li>
+<li><strong>Publish the resulting ceiling as the product:</strong> on the order of 1.4&ndash;2.9%/yr
+sustained over 10 to 5 years, and only with the stability fee near zero. State it, defend it, and let it
+be checked.</li>
+<li><strong>Then re-run the comparison.</strong> Against a target the collateral cannot fund, controller
+tuning is not testable &mdash; the backtest has been measuring a promise, not a mechanism.</li>
+</ol>
+<p>What I would not do is re-weight the index. The 20/40/40 split is not what produced this result.</p>
+</div>
+<h2>6. What this note corrects</h2>
+<div class="prose">
+<ol>
+<li><strong>"The index measured the right thing."</strong> Said in conversation on the basis that the
+index ended +28.9% against a retail basket that ended +32.3%. The agreement is substantially
+coincidental: the index's reading is driven by a gas EMA sitting at 2.630x a robust level of
+1.09&ndash;1.28x. Withdrawn.</li>
+<li><strong>The retail drift figure.</strong> +32.3% is endpoint-to-endpoint, and the final sample's
+one-day median basefee is itself 1.303x the baseline. The robust reading &mdash; median of the first 14
+days against the last 14 &mdash; is <strong>+17.3%</strong> (+51.6%/yr). Both are reported; the robust one
+should be used, which also makes the earlier "+107%/yr" annualisation an overstatement.</li>
+<li><strong>The block-mean recommendation</strong> in the published report fixes schedule dependence but
+leaves the peak obligation worse than the deployed filter. Superseded by the median above.</li>
+<li><strong>A bug found while building this.</strong> <code>protocol_*.jsonl</code> rows carry a block
+number but no timestamp, while the lookup keyed on <code>timestamp</code> &mdash; so every protocol
+lookup returned nothing and the measured system CR never reached the health function. Joined on block
+number against the grid (all 136 rows match exactly; no interpolation). Checked rather than assumed: with
+CR absent that branch of <code>_currentHealthBps</code> is skipped entirely, and the measured CR, zero bad
+debt and 1,548,322 bps of pool coverage would each have been a no-op. Re-running the full backtest changed
+<strong>0 of 17,671</strong> published values. What the bug blocked was pricing what a step costs
+borrowers, which is why it surfaced now.</li>
+</ol>
+</div>
+<h2>Method</h2>
+<div class="prose">
+<p>Same harness, same pinned data, same rules as the backtest. The integer-exact Python port of the
+deployed V4 reproduces all <strong>87 of 87</strong> real on-chain <code>update()</code> transactions to
+the wei &mdash; raw index, accepted index and gas EMA &mdash; and that gate is re-checked before any
+counterfactual is computed. Gas and pool reserves are replayed from an archive node at pinned blocks.
+Missing observations are skipped and counted, never interpolated. The trailing medians are estimated on
+every 60th block of each window; the subsampling error is measured against exact medians rather than
+asserted, at most 0.89% over the windows used here. Nothing in this note touched a deployed contract, and
+nothing in it is a deployment recommendation.</p>
+</div>
+<p class="meta"><span>SunPLS research note</span><span>29 November 2026</span><span>window 11 Jul &ndash; 29 Nov 2026 (140 days)</span><span>blocks 27008995&ndash;28176475</span><span>87/87 exact replay</span><span><a href="backtest-report.html">backtest report</a></span><span><a href="native-index-monitor.html">live monitor</a></span></p>
+</div>
+</body>
+</html>

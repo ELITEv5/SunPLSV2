@@ -611,6 +611,7 @@ See `DEPLOY.md` for the full deployment guide and recommended parameters.
 ## Research — Purchasing-Power Backtest
 
 **Report:** https://elitev5.github.io/SunPLSV2/backtest-report.html
+**Follow-up note:** https://elitev5.github.io/SunPLSV2/purchasing-power-limit.html
 **Live monitor:** https://elitev5.github.io/SunPLSV2/native-index-monitor.html
 
 The functional index oracle V4 (`0x3eE7E0E9c22DD8f3e7D2376515F1B0436B313D1f`) is **deployed as research only**. It is not referenced by the Controller, the Vault, or any other live contract, and nothing in this backtest changes that.
@@ -630,7 +631,29 @@ What it found:
 - **The health gate is a liveness check, not a solvency check.**
 - **The three baskets disagree on whether the unit helped at all** — so the open design question is whose purchasing power SunPLS is meant to preserve. That is not yet decided, and until it is, the comparison has no fixed benchmark.
 
-Status: **no deployment change is proposed or justified by this work.**
+### The follow-up note — what bounds preservation, and what does not
+
+The note answers whether the measured loss is a limit of the current index and controller or a limit of
+the approach. Both, and they can be sized separately:
+
+- **The hard limit is an accounting identity.** `CR = C / (D · R)`, and debt is denominated in SunPLS, so
+  every 1% added to R subtracts 1% from every borrower's collateral ratio. Raising R creates no purchasing
+  power; it transfers collateral from borrowers to holders, and that collateral is a **stock**. From a mint
+  at the 150% floor the entire budget is **+15.4%** before holders may redeem against vaults — spent once.
+  A sustainable indexation rate is therefore on the order of **1.4–2.9%/yr**, and only with the stability
+  fee near zero.
+- **Blockspace is not hedgeable from inside the chain.** The retail basket is 93–95% gas, and no
+  PulseChain asset appreciates when gas does, so there is no internal counterparty for the hedge.
+- **What *is* design: the gas input, not the index weights.** The deployed per-call EMA reads gas at
+  **2.630x** its launch value where every robust measure says **1.09–1.28x** — a per-call EMA capitalises
+  transients into a permanent claim on borrowers.
+- **Two fixes, measured in the harness.** A long trailing *median* input cuts schedule dependence 14x and
+  keeps the worst peak obligation solvent, where the block-mean input in the report fixes the schedule but
+  leaves the peak worse. A solvency-bounded step holds the system above its floor and, in this window, cost
+  holders nothing.
+
+Status: **no deployment change is proposed or justified by this work.** The fixes are in the simulator
+only; no deployed contract was touched.
 
 ---
 
@@ -644,6 +667,7 @@ Self-contained — no build step required. All ABIs are inlined in the HTML. Ser
 | `liquidations.html` | Dashboard — scan all vaults, liquidate (pool + auction), redeem, inspect any vault |
 | `native-index-monitor.html` | Research monitor — native + functional index oracles, policy readiness, observation log (export/import) |
 | `backtest-report.html` | Static report — reproducible purchasing-power backtest (no chain calls) |
+| `purchasing-power-limit.html` | Static note — the collateral budget that bounds any indexation policy, and the two measured fixes |
 | `ethers.umd.min.js` | ethers.js v6 bundled — no CDN dependency |
 | `sunplslogo.png` | Protocol logo |
 
