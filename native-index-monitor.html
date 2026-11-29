@@ -801,6 +801,12 @@
 <div class="section-label" style="margin-top:4px">Observation Log &nbsp;·&nbsp; <span style="color:var(--muted)">one row per your update() call — the dataset for judging whether this signal actually works</span></div>
 <div class="card" style="margin-bottom:12px">
   <div class="clabel" style="margin-bottom:10px" id="obs-log-summary">Loading…</div>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px">
+    <button onclick="exportObsLog()" style="padding:5px 12px;font-size:11px">Export log (JSON)</button>
+    <button onclick="document.getElementById('obs-log-import').click()" style="padding:5px 12px;font-size:11px">Import / merge…</button>
+    <input type="file" id="obs-log-import" accept="application/json,.json" style="display:none" onchange="importObsLog(this)">
+    <span id="obs-log-io-msg" style="font-size:11px;color:var(--muted)">This log lives only in this browser's storage — export it, it is the only copy.</span>
+  </div>
   <table>
     <thead>
       <tr><th>Time</th><th>Regime</th><th>Native</th><th>Functional v4</th><th>Health</th><th>PLS/USD</th></tr>
@@ -1446,6 +1452,91 @@ function recordObservation(nativeTs, functionalTs, snap) {
   obsLog = obsLog.slice(-OBS_LOG_LIMIT);
   localStorage.setItem(OBS_LOG_KEY, JSON.stringify(obsLog));
   renderObsLog();
+}
+
+// ── Export / import the observation log ──────────────────────────────────────
+// This log exists ONLY in this browser's localStorage. A different browser,
+// profile or machine has a different (usually empty) log, and clearing site data
+// destroys it. It also holds two fields that were never written on chain and so
+// cannot be rebuilt from an archive node: the wall-clock time each row was
+// captured, and the healthBps read live at refresh time. A controller replay is a
+// function of exactly those, which is why a replay of this log and a replay of the
+// chain's own update() events do not agree. Export it.
+function obsLogIoMsg(text, bad) {
+  const el = document.getElementById('obs-log-io-msg');
+  if (!el) return;
+  el.textContent = text;
+  el.style.color = bad ? 'var(--red)' : 'var(--muted)';
+}
+
+function exportObsLog() {
+  if (!obsLog.length) { obsLogIoMsg('Nothing to export yet — no observations logged.', true); return; }
+  const payload = {
+    format: 'sunpls-obs-log',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    functionalOracle: ADDR.functionalEMA,
+    nativeOracle: ADDR.index,
+    rows: obsLog.length,
+    observations: obsLog,
+  };
+  try {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'sunpls-obs-log-' + new Date().toISOString().slice(0, 10) + '.json';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
+    obsLogIoMsg(obsLog.length.toLocaleString() + ' observation' + (obsLog.length === 1 ? '' : 's') + ' exported.');
+  } catch (e) {
+    obsLogIoMsg('Export failed: ' + e.message, true);
+  }
+}
+
+// Merges rather than replaces, de-duplicated on (time, nativeTs, functionalTs),
+// so logs captured on two machines can be combined without losing either side.
+function importObsLog(input) {
+  const file = input.files && input.files[0];
+  input.value = '';
+  if (!file) return;
+  const fr = new FileReader();
+  fr.onerror = () => obsLogIoMsg('Could not read that file.', true);
+  fr.onload = () => {
+    let incoming;
+    try {
+      const parsed = JSON.parse(fr.result);
+      incoming = Array.isArray(parsed) ? parsed : parsed && parsed.observations;
+    } catch (e) {
+      obsLogIoMsg('Not valid JSON: ' + e.message, true);
+      return;
+    }
+    if (!Array.isArray(incoming)) { obsLogIoMsg('No observations array in that file.', true); return; }
+    const key = o => [o.time, o.nativeTs, o.functionalTs].join('|');
+    const seen = new Set(obsLog.map(key));
+    let added = 0, skipped = 0;
+    for (const o of incoming) {
+      if (!o || o.time == null) { skipped++; continue; }
+      if (seen.has(key(o))) { skipped++; continue; }
+      seen.add(key(o));
+      obsLog.push(o);
+      added++;
+    }
+    obsLog.sort((a, b) => a.time - b.time);
+    obsLog = obsLog.slice(-OBS_LOG_LIMIT);
+    try {
+      localStorage.setItem(OBS_LOG_KEY, JSON.stringify(obsLog));
+    } catch (e) {
+      obsLogIoMsg('Merged in memory but could not save: ' + e.message, true);
+      renderObsLog();
+      return;
+    }
+    renderObsLog();
+    obsLogIoMsg(added.toLocaleString() + ' new, ' + skipped.toLocaleString() + ' already present — '
+      + obsLog.length.toLocaleString() + ' total. Reload or poke an oracle to replay the simulator over it.');
+  };
+  fr.readAsText(file);
 }
 
 function renderObsLog() {
@@ -2375,8 +2466,18 @@ async function refresh() {
 
       // ── Phase 5 Controller Simulator — reads the real obsLog, writes nothing ──
       {
+        // Only rows from the functional oracle currently being read. Each new
+        // oracle deploy starts its accepted index at 1.0, so accepted values are
+        // not comparable across versions — and fAnchor inside simulateController
+        // is taken from the FIRST replayed row, which means one pre-v4 row at the
+        // head of the log silently anchors the whole replay to v3's baseline and
+        // every drift figure below it. The log table already draws a divider at
+        // that boundary and warns the values aren't comparable across it; this is
+        // the simulator honouring its own warning. Rows logged before the
+        // oracleAddress field existed are pre-v4 by definition, so they drop out.
         const simObs = obsLog
           .filter(o => o.nativeAccepted != null && o.functionalAccepted != null && o.healthBps != null)
+          .filter(o => (o.oracleAddress || null) === ADDR.functionalEMA)
           .map(o => ({ time: o.time, nativeAccepted: o.nativeAccepted, functionalAccepted: o.functionalAccepted, healthBps: o.healthBps }));
 
         const currentR = +ethers.utils.formatUnits(R, 18);
