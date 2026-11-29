@@ -1,0 +1,2046 @@
+{
+  "A": [
+    {
+      "time_ms": 1783814515000,
+      "functionalAccepted": 0.9990355610241659,
+      "nativeAccepted": 1.035125606028218,
+      "healthBps": 10000,
+      "block": 27009046,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783816815000,
+      "functionalAccepted": 0.9968205216576579,
+      "nativeAccepted": 1.0247743499679358,
+      "healthBps": 10000,
+      "block": 27009263,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783835645000,
+      "functionalAccepted": 0.9964582216463437,
+      "nativeAccepted": 1.0286142842432002,
+      "healthBps": 5000,
+      "block": 27011069,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783836365000,
+      "functionalAccepted": 0.9972469719987765,
+      "nativeAccepted": 1.0322839023774608,
+      "healthBps": 10000,
+      "block": 27011138,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783837205000,
+      "functionalAccepted": 0.9952578129078206,
+      "nativeAccepted": 1.0329112556395632,
+      "healthBps": 10000,
+      "block": 27011217,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783867265000,
+      "functionalAccepted": 0.9929611496425805,
+      "nativeAccepted": 1.0337867962771021,
+      "healthBps": 5000,
+      "block": 27014087,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783905985000,
+      "functionalAccepted": 0.9922690064045631,
+      "nativeAccepted": 1.023448928314331,
+      "healthBps": 5000,
+      "block": 27017746,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783960345000,
+      "functionalAccepted": 1.0021916964686086,
+      "nativeAccepted": 1.0336834175974745,
+      "healthBps": 5000,
+      "block": 27022940,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784068715000,
+      "functionalAccepted": 1.0046972287038531,
+      "nativeAccepted": 1.033119975321993,
+      "healthBps": 5000,
+      "block": 27032920,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784088685000,
+      "functionalAccepted": 1.0018610717740812,
+      "nativeAccepted": 1.041141834528065,
+      "healthBps": 5000,
+      "block": 27034738,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784300155000,
+      "functionalAccepted": 1.0017510914686478,
+      "nativeAccepted": 1.0515532528733456,
+      "healthBps": 5000,
+      "block": 27054563,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784332665000,
+      "functionalAccepted": 0.9990142769988757,
+      "nativeAccepted": 1.0528197500581689,
+      "healthBps": 5000,
+      "block": 27057693,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784386515000,
+      "functionalAccepted": 1.0029563228522382,
+      "nativeAccepted": 1.0513183240288717,
+      "healthBps": 5000,
+      "block": 27062890,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784784585000,
+      "functionalAccepted": 1.0034654356828425,
+      "nativeAccepted": 1.0553160140423192,
+      "healthBps": 5000,
+      "block": 27100519,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784938615000,
+      "functionalAccepted": 0.9988540614232099,
+      "nativeAccepted": 1.0581960375000317,
+      "healthBps": 5000,
+      "block": 27115243,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785123225000,
+      "functionalAccepted": 1.008842602037442,
+      "nativeAccepted": 1.068777997875032,
+      "healthBps": 5000,
+      "block": 27132985,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785211095000,
+      "functionalAccepted": 1.006689820117137,
+      "nativeAccepted": 1.069500379968246,
+      "healthBps": 5000,
+      "block": 27141455,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785386985000,
+      "functionalAccepted": 1.0037767831461066,
+      "nativeAccepted": 1.0801953837679283,
+      "healthBps": 5000,
+      "block": 27158352,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785447385000,
+      "functionalAccepted": 1.0138145509775676,
+      "nativeAccepted": 1.090997337605608,
+      "healthBps": 5000,
+      "block": 27164141,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785507805000,
+      "functionalAccepted": 1.0139619205031445,
+      "nativeAccepted": 1.101907310981664,
+      "healthBps": 5000,
+      "block": 27169961,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785507855000,
+      "functionalAccepted": 1.0080353338581431,
+      "nativeAccepted": 1.1129263840914805,
+      "healthBps": 10000,
+      "block": 27169966,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785552505000,
+      "functionalAccepted": 1.0047810838513114,
+      "nativeAccepted": 1.123659587073775,
+      "healthBps": 5000,
+      "block": 27174250,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785553775000,
+      "functionalAccepted": 1.0014524228156312,
+      "nativeAccepted": 1.1124229912030372,
+      "healthBps": 10000,
+      "block": 27174373,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785554205000,
+      "functionalAccepted": 1.006066878622544,
+      "nativeAccepted": 1.1235472211150674,
+      "healthBps": 10000,
+      "block": 27174415,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785593425000,
+      "functionalAccepted": 1.0085546703927686,
+      "nativeAccepted": 1.1347826933262182,
+      "healthBps": 5000,
+      "block": 27178192,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785593925000,
+      "functionalAccepted": 1.005131374742342,
+      "nativeAccepted": 1.1276269746218361,
+      "healthBps": 10000,
+      "block": 27178242,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785605495000,
+      "functionalAccepted": 1.0151826884897657,
+      "nativeAccepted": 1.1389032443680545,
+      "healthBps": 5000,
+      "block": 27179354,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785679215000,
+      "functionalAccepted": 1.0253345153746631,
+      "nativeAccepted": 1.1275142119243737,
+      "healthBps": 5000,
+      "block": 27186418,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785812855000,
+      "functionalAccepted": 1.0345138404421397,
+      "nativeAccepted": 1.11623906980513,
+      "healthBps": 5000,
+      "block": 27199286,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785855215000,
+      "functionalAccepted": 1.028945099596724,
+      "nativeAccepted": 1.1050766791070787,
+      "healthBps": 5000,
+      "block": 27203368,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785935575000,
+      "functionalAccepted": 1.0264033332882447,
+      "nativeAccepted": 1.1161274458981496,
+      "healthBps": 5000,
+      "block": 27211089,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786156075000,
+      "functionalAccepted": 1.0181845560824072,
+      "nativeAccepted": 1.127288720357131,
+      "healthBps": 5000,
+      "block": 27232292,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786199525000,
+      "functionalAccepted": 1.0089002528769735,
+      "nativeAccepted": 1.1385616075607023,
+      "healthBps": 5000,
+      "block": 27236464,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786200885000,
+      "functionalAccepted": 1.0021820187749928,
+      "nativeAccepted": 1.1499472236363093,
+      "healthBps": 10000,
+      "block": 27236595,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786231325000,
+      "functionalAccepted": 0.9927274644601006,
+      "nativeAccepted": 1.1442901853115754,
+      "healthBps": 5000,
+      "block": 27239523,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786283115000,
+      "functionalAccepted": 0.9860085478393399,
+      "nativeAccepted": 1.1552465282308868,
+      "healthBps": 5000,
+      "block": 27244477,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786373555000,
+      "functionalAccepted": 0.9808651775038854,
+      "nativeAccepted": 1.1624439591045013,
+      "healthBps": 5000,
+      "block": 27253144,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786374805000,
+      "functionalAccepted": 0.9757417498575989,
+      "nativeAccepted": 1.1669449113003374,
+      "healthBps": 10000,
+      "block": 27253266,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786376955000,
+      "functionalAccepted": 0.9716908930401078,
+      "nativeAccepted": 1.1711932622127799,
+      "healthBps": 10000,
+      "block": 27253471,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786377565000,
+      "functionalAccepted": 0.9814078019705088,
+      "nativeAccepted": 1.1829051948349074,
+      "healthBps": 5000,
+      "block": 27253529,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786381355000,
+      "functionalAccepted": 0.9912218799902139,
+      "nativeAccepted": 1.1947342467832567,
+      "healthBps": 10000,
+      "block": 27253889,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786416575000,
+      "functionalAccepted": 0.9959674203822843,
+      "nativeAccepted": 1.182786904315424,
+      "healthBps": 5000,
+      "block": 27257274,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786417155000,
+      "functionalAccepted": 0.9900345607118971,
+      "nativeAccepted": 1.1709590352722699,
+      "healthBps": 5000,
+      "block": 27257327,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786417255000,
+      "functionalAccepted": 0.9856129393944678,
+      "nativeAccepted": 1.1592494449195472,
+      "healthBps": 10000,
+      "block": 27257336,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786417665000,
+      "functionalAccepted": 0.9821312766444242,
+      "nativeAccepted": 1.159678700969142,
+      "healthBps": 10000,
+      "block": 27257374,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786459445000,
+      "functionalAccepted": 0.9779521470708796,
+      "nativeAccepted": 1.1673267909310798,
+      "healthBps": 5000,
+      "block": 27261405,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786541525000,
+      "functionalAccepted": 0.9877316685415883,
+      "nativeAccepted": 1.1790000588403906,
+      "healthBps": 5000,
+      "block": 27269286,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786633965000,
+      "functionalAccepted": 0.9861749520633667,
+      "nativeAccepted": 1.1672100582519866,
+      "healthBps": 5000,
+      "block": 27278195,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786649195000,
+      "functionalAccepted": 0.9836278614244426,
+      "nativeAccepted": 1.1555379576694669,
+      "healthBps": 5000,
+      "block": 27279656,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786659615000,
+      "functionalAccepted": 0.9785732136734991,
+      "nativeAccepted": 1.1439825780927722,
+      "healthBps": 5000,
+      "block": 27280659,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786677345000,
+      "functionalAccepted": 0.9775046653688416,
+      "nativeAccepted": 1.1554224038736998,
+      "healthBps": 5000,
+      "block": 27282350,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786717025000,
+      "functionalAccepted": 0.9744635502018535,
+      "nativeAccepted": 1.146148593013643,
+      "healthBps": 5000,
+      "block": 27286185,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786814385000,
+      "functionalAccepted": 0.984208185703872,
+      "nativeAccepted": 1.1576100789437793,
+      "healthBps": 5000,
+      "block": 27295568,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786830125000,
+      "functionalAccepted": 0.9846149693927644,
+      "nativeAccepted": 1.1691861797332173,
+      "healthBps": 5000,
+      "block": 27297080,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786841125000,
+      "functionalAccepted": 0.994461119086692,
+      "nativeAccepted": 1.1808780415305493,
+      "healthBps": 5000,
+      "block": 27298146,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786841795000,
+      "functionalAccepted": 1.0044057302775589,
+      "nativeAccepted": 1.1926868219458546,
+      "healthBps": 5000,
+      "block": 27298210,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786841935000,
+      "functionalAccepted": 1.0144497875803347,
+      "nativeAccepted": 1.2046136901653133,
+      "healthBps": 5000,
+      "block": 27298224,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786843565000,
+      "functionalAccepted": 1.0245942854561378,
+      "nativeAccepted": 1.2166598270669666,
+      "healthBps": 10000,
+      "block": 27298381,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786851375000,
+      "functionalAccepted": 1.0348402283106992,
+      "nativeAccepted": 1.204493228796297,
+      "healthBps": 5000,
+      "block": 27299142,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786889255000,
+      "functionalAccepted": 1.0451886305938063,
+      "nativeAccepted": 1.1924482965083338,
+      "healthBps": 5000,
+      "block": 27302783,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786890155000,
+      "functionalAccepted": 1.041693060206888,
+      "nativeAccepted": 1.1805238135432505,
+      "healthBps": 10000,
+      "block": 27302871,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787021025000,
+      "functionalAccepted": 1.0312761296048192,
+      "nativeAccepted": 1.168718575407818,
+      "healthBps": 5000,
+      "block": 27315415,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787062125000,
+      "functionalAccepted": 1.0354772192898254,
+      "nativeAccepted": 1.180405761161896,
+      "healthBps": 5000,
+      "block": 27319343,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787091345000,
+      "functionalAccepted": 1.0254257042648354,
+      "nativeAccepted": 1.169568513156987,
+      "healthBps": 5000,
+      "block": 27322149,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787156985000,
+      "functionalAccepted": 1.0356799613074836,
+      "nativeAccepted": 1.181264198288557,
+      "healthBps": 5000,
+      "block": 27328188,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787192235000,
+      "functionalAccepted": 1.0460367609205585,
+      "nativeAccepted": 1.1817231482177362,
+      "healthBps": 5000,
+      "block": 27331282,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787233725000,
+      "functionalAccepted": 1.0564971285297642,
+      "nativeAccepted": 1.1909772668766287,
+      "healthBps": 5000,
+      "block": 27334964,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787265475000,
+      "functionalAccepted": 1.0670620998150617,
+      "nativeAccepted": 1.202887039545395,
+      "healthBps": 5000,
+      "block": 27337732,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787265675000,
+      "functionalAccepted": 1.0777327208132124,
+      "nativeAccepted": 1.202887039545395,
+      "healthBps": 10000,
+      "block": 27337750,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787334715000,
+      "functionalAccepted": 1.0885100480213443,
+      "nativeAccepted": 1.2149159099408489,
+      "healthBps": 5000,
+      "block": 27344269,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787443055000,
+      "functionalAccepted": 1.0993951485015578,
+      "nativeAccepted": 1.2270650690402576,
+      "healthBps": 5000,
+      "block": 27354642,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787443835000,
+      "functionalAccepted": 1.1103890999865735,
+      "nativeAccepted": 1.23933571973066,
+      "healthBps": 10000,
+      "block": 27354719,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787523275000,
+      "functionalAccepted": 1.121492990986439,
+      "nativeAccepted": 1.2517290769279668,
+      "healthBps": 5000,
+      "block": 27362438,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787575885000,
+      "functionalAccepted": 1.1327079208963036,
+      "nativeAccepted": 1.2642463676972462,
+      "healthBps": 5000,
+      "block": 27367535,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787627145000,
+      "functionalAccepted": 1.1440350001052666,
+      "nativeAccepted": 1.2768888313742188,
+      "healthBps": 5000,
+      "block": 27372507,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787627385000,
+      "functionalAccepted": 1.1554753501063193,
+      "nativeAccepted": 1.289657719687961,
+      "healthBps": 10000,
+      "block": 27372528,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787627655000,
+      "functionalAccepted": 1.1670301036073825,
+      "nativeAccepted": 1.3025542968848407,
+      "healthBps": 10000,
+      "block": 27372554,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787664845000,
+      "functionalAccepted": 1.1787004046434562,
+      "nativeAccepted": 1.289528753915992,
+      "healthBps": 5000,
+      "block": 27376146,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787750045000,
+      "functionalAccepted": 1.190487408689891,
+      "nativeAccepted": 1.3024240414551522,
+      "healthBps": 5000,
+      "block": 27384390,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787771575000,
+      "functionalAccepted": 1.2023922827767897,
+      "nativeAccepted": 1.2893998010406005,
+      "healthBps": 5000,
+      "block": 27386468,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787926745000,
+      "functionalAccepted": 1.2144162056045575,
+      "nativeAccepted": 1.3022937990510064,
+      "healthBps": 5000,
+      "block": 27401510,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1788406285000,
+      "functionalAccepted": 1.2265603676606032,
+      "nativeAccepted": 1.2892708610604966,
+      "healthBps": 5000,
+      "block": 27448150,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1788443715000,
+      "functionalAccepted": 1.2388259713372094,
+      "nativeAccepted": 1.2763781524498916,
+      "healthBps": 5000,
+      "block": 27451774,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1788666965000,
+      "functionalAccepted": 1.2512142310505812,
+      "nativeAccepted": 1.2636143709253926,
+      "healthBps": 5000,
+      "block": 27473427,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1789274285000,
+      "functionalAccepted": 1.2637263733610873,
+      "nativeAccepted": 1.2509782272161387,
+      "healthBps": 5000,
+      "block": 27532474,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1789965575000,
+      "functionalAccepted": 1.276363637094698,
+      "nativeAccepted": 1.2384684449439771,
+      "healthBps": 5000,
+      "block": 27599352,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1795836155000,
+      "functionalAccepted": 1.2891272734656452,
+      "nativeAccepted": 1.2260837604945374,
+      "healthBps": 5000,
+      "block": 28168982,
+      "src": "v4"
+    }
+  ],
+  "B": [
+    {
+      "time_ms": 1783814505000,
+      "functionalAccepted": 1.0,
+      "nativeAccepted": 1.035125606028218,
+      "healthBps": 10000,
+      "block": 27009045,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783814515000,
+      "functionalAccepted": 0.9990355610241659,
+      "nativeAccepted": 1.035125606028218,
+      "healthBps": 10000,
+      "block": 27009046,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783816805000,
+      "functionalAccepted": 0.9990355610241659,
+      "nativeAccepted": 1.0247743499679358,
+      "healthBps": 10000,
+      "block": 27009262,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783816815000,
+      "functionalAccepted": 0.9968205216576579,
+      "nativeAccepted": 1.0247743499679358,
+      "healthBps": 10000,
+      "block": 27009263,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783835635000,
+      "functionalAccepted": 0.9968205216576579,
+      "nativeAccepted": 1.0286142842432002,
+      "healthBps": 5000,
+      "block": 27011068,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783835645000,
+      "functionalAccepted": 0.9964582216463437,
+      "nativeAccepted": 1.0286142842432002,
+      "healthBps": 10000,
+      "block": 27011069,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783836355000,
+      "functionalAccepted": 0.9964582216463437,
+      "nativeAccepted": 1.0322839023774608,
+      "healthBps": 10000,
+      "block": 27011137,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783836365000,
+      "functionalAccepted": 0.9972469719987765,
+      "nativeAccepted": 1.0322839023774608,
+      "healthBps": 10000,
+      "block": 27011138,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783837195000,
+      "functionalAccepted": 0.9972469719987765,
+      "nativeAccepted": 1.0329112556395632,
+      "healthBps": 10000,
+      "block": 27011216,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783837205000,
+      "functionalAccepted": 0.9952578129078206,
+      "nativeAccepted": 1.0329112556395632,
+      "healthBps": 10000,
+      "block": 27011217,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783867255000,
+      "functionalAccepted": 0.9952578129078206,
+      "nativeAccepted": 1.0337867962771021,
+      "healthBps": 5000,
+      "block": 27014086,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783867265000,
+      "functionalAccepted": 0.9929611496425805,
+      "nativeAccepted": 1.0337867962771021,
+      "healthBps": 10000,
+      "block": 27014087,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783905975000,
+      "functionalAccepted": 0.9929611496425805,
+      "nativeAccepted": 1.023448928314331,
+      "healthBps": 5000,
+      "block": 27017745,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783905985000,
+      "functionalAccepted": 0.9922690064045631,
+      "nativeAccepted": 1.023448928314331,
+      "healthBps": 10000,
+      "block": 27017746,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1783960335000,
+      "functionalAccepted": 0.9922690064045631,
+      "nativeAccepted": 1.0336834175974745,
+      "healthBps": 5000,
+      "block": 27022939,
+      "src": "native"
+    },
+    {
+      "time_ms": 1783960345000,
+      "functionalAccepted": 1.0021916964686086,
+      "nativeAccepted": 1.0336834175974745,
+      "healthBps": 10000,
+      "block": 27022940,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784068705000,
+      "functionalAccepted": 1.0021916964686086,
+      "nativeAccepted": 1.033119975321993,
+      "healthBps": 5000,
+      "block": 27032919,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784068715000,
+      "functionalAccepted": 1.0046972287038531,
+      "nativeAccepted": 1.033119975321993,
+      "healthBps": 10000,
+      "block": 27032920,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784088675000,
+      "functionalAccepted": 1.0046972287038531,
+      "nativeAccepted": 1.041141834528065,
+      "healthBps": 5000,
+      "block": 27034737,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784088685000,
+      "functionalAccepted": 1.0018610717740812,
+      "nativeAccepted": 1.041141834528065,
+      "healthBps": 10000,
+      "block": 27034738,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784300145000,
+      "functionalAccepted": 1.0018610717740812,
+      "nativeAccepted": 1.0515532528733456,
+      "healthBps": 5000,
+      "block": 27054562,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784300155000,
+      "functionalAccepted": 1.0017510914686478,
+      "nativeAccepted": 1.0515532528733456,
+      "healthBps": 10000,
+      "block": 27054563,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784332655000,
+      "functionalAccepted": 1.0017510914686478,
+      "nativeAccepted": 1.0528197500581689,
+      "healthBps": 5000,
+      "block": 27057692,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784332665000,
+      "functionalAccepted": 0.9990142769988757,
+      "nativeAccepted": 1.0528197500581689,
+      "healthBps": 10000,
+      "block": 27057693,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784386095000,
+      "functionalAccepted": 0.9990142769988757,
+      "nativeAccepted": 1.0513183240288717,
+      "healthBps": 5000,
+      "block": 27062848,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784386515000,
+      "functionalAccepted": 1.0029563228522382,
+      "nativeAccepted": 1.0513183240288717,
+      "healthBps": 10000,
+      "block": 27062890,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784784575000,
+      "functionalAccepted": 1.0029563228522382,
+      "nativeAccepted": 1.0553160140423192,
+      "healthBps": 5000,
+      "block": 27100518,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784784585000,
+      "functionalAccepted": 1.0034654356828425,
+      "nativeAccepted": 1.0553160140423192,
+      "healthBps": 10000,
+      "block": 27100519,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1784938595000,
+      "functionalAccepted": 1.0034654356828425,
+      "nativeAccepted": 1.0581960375000317,
+      "healthBps": 5000,
+      "block": 27115241,
+      "src": "native"
+    },
+    {
+      "time_ms": 1784938615000,
+      "functionalAccepted": 0.9988540614232099,
+      "nativeAccepted": 1.0581960375000317,
+      "healthBps": 10000,
+      "block": 27115243,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785123215000,
+      "functionalAccepted": 0.9988540614232099,
+      "nativeAccepted": 1.068777997875032,
+      "healthBps": 5000,
+      "block": 27132984,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785123225000,
+      "functionalAccepted": 1.008842602037442,
+      "nativeAccepted": 1.068777997875032,
+      "healthBps": 10000,
+      "block": 27132985,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785211085000,
+      "functionalAccepted": 1.008842602037442,
+      "nativeAccepted": 1.069500379968246,
+      "healthBps": 5000,
+      "block": 27141454,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785211095000,
+      "functionalAccepted": 1.006689820117137,
+      "nativeAccepted": 1.069500379968246,
+      "healthBps": 10000,
+      "block": 27141455,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785386985000,
+      "functionalAccepted": 1.0037767831461066,
+      "nativeAccepted": 1.0801953837679283,
+      "healthBps": 10000,
+      "block": 27158352,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785447365000,
+      "functionalAccepted": 1.0037767831461066,
+      "nativeAccepted": 1.090997337605608,
+      "healthBps": 5000,
+      "block": 27164139,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785447385000,
+      "functionalAccepted": 1.0138145509775676,
+      "nativeAccepted": 1.090997337605608,
+      "healthBps": 10000,
+      "block": 27164141,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785507805000,
+      "functionalAccepted": 1.0139619205031445,
+      "nativeAccepted": 1.101907310981664,
+      "healthBps": 10000,
+      "block": 27169961,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785507845000,
+      "functionalAccepted": 1.0139619205031445,
+      "nativeAccepted": 1.1129263840914805,
+      "healthBps": 10000,
+      "block": 27169965,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785507855000,
+      "functionalAccepted": 1.0080353338581431,
+      "nativeAccepted": 1.1129263840914805,
+      "healthBps": 10000,
+      "block": 27169966,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785552495000,
+      "functionalAccepted": 1.0080353338581431,
+      "nativeAccepted": 1.123659587073775,
+      "healthBps": 5000,
+      "block": 27174249,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785552505000,
+      "functionalAccepted": 1.0047810838513114,
+      "nativeAccepted": 1.123659587073775,
+      "healthBps": 10000,
+      "block": 27174250,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785553765000,
+      "functionalAccepted": 1.0047810838513114,
+      "nativeAccepted": 1.1124229912030372,
+      "healthBps": 10000,
+      "block": 27174372,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785553775000,
+      "functionalAccepted": 1.0014524228156312,
+      "nativeAccepted": 1.1124229912030372,
+      "healthBps": 10000,
+      "block": 27174373,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785554195000,
+      "functionalAccepted": 1.0014524228156312,
+      "nativeAccepted": 1.1235472211150674,
+      "healthBps": 10000,
+      "block": 27174414,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785554205000,
+      "functionalAccepted": 1.006066878622544,
+      "nativeAccepted": 1.1235472211150674,
+      "healthBps": 10000,
+      "block": 27174415,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785593415000,
+      "functionalAccepted": 1.006066878622544,
+      "nativeAccepted": 1.1347826933262182,
+      "healthBps": 5000,
+      "block": 27178191,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785593425000,
+      "functionalAccepted": 1.0085546703927686,
+      "nativeAccepted": 1.1347826933262182,
+      "healthBps": 10000,
+      "block": 27178192,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785593915000,
+      "functionalAccepted": 1.0085546703927686,
+      "nativeAccepted": 1.1276269746218361,
+      "healthBps": 10000,
+      "block": 27178241,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785593925000,
+      "functionalAccepted": 1.005131374742342,
+      "nativeAccepted": 1.1276269746218361,
+      "healthBps": 10000,
+      "block": 27178242,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785605485000,
+      "functionalAccepted": 1.005131374742342,
+      "nativeAccepted": 1.1389032443680545,
+      "healthBps": 5000,
+      "block": 27179353,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785605495000,
+      "functionalAccepted": 1.0151826884897657,
+      "nativeAccepted": 1.1389032443680545,
+      "healthBps": 10000,
+      "block": 27179354,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785679205000,
+      "functionalAccepted": 1.0151826884897657,
+      "nativeAccepted": 1.1275142119243737,
+      "healthBps": 5000,
+      "block": 27186417,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785679215000,
+      "functionalAccepted": 1.0253345153746631,
+      "nativeAccepted": 1.1275142119243737,
+      "healthBps": 10000,
+      "block": 27186418,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785812845000,
+      "functionalAccepted": 1.0253345153746631,
+      "nativeAccepted": 1.11623906980513,
+      "healthBps": 5000,
+      "block": 27199285,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785812855000,
+      "functionalAccepted": 1.0345138404421397,
+      "nativeAccepted": 1.11623906980513,
+      "healthBps": 10000,
+      "block": 27199286,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785855205000,
+      "functionalAccepted": 1.0345138404421397,
+      "nativeAccepted": 1.1050766791070787,
+      "healthBps": 5000,
+      "block": 27203367,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785855215000,
+      "functionalAccepted": 1.028945099596724,
+      "nativeAccepted": 1.1050766791070787,
+      "healthBps": 10000,
+      "block": 27203368,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1785935545000,
+      "functionalAccepted": 1.028945099596724,
+      "nativeAccepted": 1.1161274458981496,
+      "healthBps": 5000,
+      "block": 27211087,
+      "src": "native"
+    },
+    {
+      "time_ms": 1785935575000,
+      "functionalAccepted": 1.0264033332882447,
+      "nativeAccepted": 1.1161274458981496,
+      "healthBps": 10000,
+      "block": 27211089,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786156075000,
+      "functionalAccepted": 1.0181845560824072,
+      "nativeAccepted": 1.127288720357131,
+      "healthBps": 10000,
+      "block": 27232292,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786199515000,
+      "functionalAccepted": 1.0181845560824072,
+      "nativeAccepted": 1.1385616075607023,
+      "healthBps": 5000,
+      "block": 27236463,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786199525000,
+      "functionalAccepted": 1.0089002528769735,
+      "nativeAccepted": 1.1385616075607023,
+      "healthBps": 10000,
+      "block": 27236464,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786200875000,
+      "functionalAccepted": 1.0089002528769735,
+      "nativeAccepted": 1.1499472236363093,
+      "healthBps": 10000,
+      "block": 27236594,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786200885000,
+      "functionalAccepted": 1.0021820187749928,
+      "nativeAccepted": 1.1499472236363093,
+      "healthBps": 10000,
+      "block": 27236595,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786231315000,
+      "functionalAccepted": 1.0021820187749928,
+      "nativeAccepted": 1.1442901853115754,
+      "healthBps": 5000,
+      "block": 27239522,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786231325000,
+      "functionalAccepted": 0.9927274644601006,
+      "nativeAccepted": 1.1442901853115754,
+      "healthBps": 10000,
+      "block": 27239523,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786283105000,
+      "functionalAccepted": 0.9927274644601006,
+      "nativeAccepted": 1.1552465282308868,
+      "healthBps": 5000,
+      "block": 27244476,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786283115000,
+      "functionalAccepted": 0.9860085478393399,
+      "nativeAccepted": 1.1552465282308868,
+      "healthBps": 10000,
+      "block": 27244477,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786373545000,
+      "functionalAccepted": 0.9860085478393399,
+      "nativeAccepted": 1.1624439591045013,
+      "healthBps": 5000,
+      "block": 27253143,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786373555000,
+      "functionalAccepted": 0.9808651775038854,
+      "nativeAccepted": 1.1624439591045013,
+      "healthBps": 10000,
+      "block": 27253144,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786374785000,
+      "functionalAccepted": 0.9808651775038854,
+      "nativeAccepted": 1.1669449113003374,
+      "healthBps": 10000,
+      "block": 27253265,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786374805000,
+      "functionalAccepted": 0.9757417498575989,
+      "nativeAccepted": 1.1669449113003374,
+      "healthBps": 10000,
+      "block": 27253266,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786376945000,
+      "functionalAccepted": 0.9757417498575989,
+      "nativeAccepted": 1.1711932622127799,
+      "healthBps": 10000,
+      "block": 27253470,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786376955000,
+      "functionalAccepted": 0.9716908930401078,
+      "nativeAccepted": 1.1711932622127799,
+      "healthBps": 10000,
+      "block": 27253471,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786377555000,
+      "functionalAccepted": 0.9716908930401078,
+      "nativeAccepted": 1.1829051948349074,
+      "healthBps": 5000,
+      "block": 27253528,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786377565000,
+      "functionalAccepted": 0.9814078019705088,
+      "nativeAccepted": 1.1829051948349074,
+      "healthBps": 5000,
+      "block": 27253529,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786381345000,
+      "functionalAccepted": 0.9814078019705088,
+      "nativeAccepted": 1.1947342467832567,
+      "healthBps": 10000,
+      "block": 27253888,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786381355000,
+      "functionalAccepted": 0.9912218799902139,
+      "nativeAccepted": 1.1947342467832567,
+      "healthBps": 10000,
+      "block": 27253889,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786416555000,
+      "functionalAccepted": 0.9912218799902139,
+      "nativeAccepted": 1.182786904315424,
+      "healthBps": 5000,
+      "block": 27257272,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786416575000,
+      "functionalAccepted": 0.9959674203822843,
+      "nativeAccepted": 1.182786904315424,
+      "healthBps": 10000,
+      "block": 27257274,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786417145000,
+      "functionalAccepted": 0.9959674203822843,
+      "nativeAccepted": 1.1709590352722699,
+      "healthBps": 5000,
+      "block": 27257326,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786417155000,
+      "functionalAccepted": 0.9900345607118971,
+      "nativeAccepted": 1.1709590352722699,
+      "healthBps": 5000,
+      "block": 27257327,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786417245000,
+      "functionalAccepted": 0.9900345607118971,
+      "nativeAccepted": 1.1592494449195472,
+      "healthBps": 10000,
+      "block": 27257335,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786417255000,
+      "functionalAccepted": 0.9856129393944678,
+      "nativeAccepted": 1.1592494449195472,
+      "healthBps": 10000,
+      "block": 27257336,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786417655000,
+      "functionalAccepted": 0.9856129393944678,
+      "nativeAccepted": 1.159678700969142,
+      "healthBps": 10000,
+      "block": 27257373,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786417665000,
+      "functionalAccepted": 0.9821312766444242,
+      "nativeAccepted": 1.159678700969142,
+      "healthBps": 10000,
+      "block": 27257374,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786459435000,
+      "functionalAccepted": 0.9821312766444242,
+      "nativeAccepted": 1.1673267909310798,
+      "healthBps": 5000,
+      "block": 27261404,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786459445000,
+      "functionalAccepted": 0.9779521470708796,
+      "nativeAccepted": 1.1673267909310798,
+      "healthBps": 10000,
+      "block": 27261405,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786541515000,
+      "functionalAccepted": 0.9779521470708796,
+      "nativeAccepted": 1.1790000588403906,
+      "healthBps": 5000,
+      "block": 27269285,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786541525000,
+      "functionalAccepted": 0.9877316685415883,
+      "nativeAccepted": 1.1790000588403906,
+      "healthBps": 10000,
+      "block": 27269286,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786633955000,
+      "functionalAccepted": 0.9877316685415883,
+      "nativeAccepted": 1.1672100582519866,
+      "healthBps": 5000,
+      "block": 27278194,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786633965000,
+      "functionalAccepted": 0.9861749520633667,
+      "nativeAccepted": 1.1672100582519866,
+      "healthBps": 10000,
+      "block": 27278195,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786649185000,
+      "functionalAccepted": 0.9861749520633667,
+      "nativeAccepted": 1.1555379576694669,
+      "healthBps": 5000,
+      "block": 27279655,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786649195000,
+      "functionalAccepted": 0.9836278614244426,
+      "nativeAccepted": 1.1555379576694669,
+      "healthBps": 10000,
+      "block": 27279656,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786659595000,
+      "functionalAccepted": 0.9836278614244426,
+      "nativeAccepted": 1.1439825780927722,
+      "healthBps": 5000,
+      "block": 27280657,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786659615000,
+      "functionalAccepted": 0.9785732136734991,
+      "nativeAccepted": 1.1439825780927722,
+      "healthBps": 10000,
+      "block": 27280659,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786677335000,
+      "functionalAccepted": 0.9785732136734991,
+      "nativeAccepted": 1.1554224038736998,
+      "healthBps": 5000,
+      "block": 27282349,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786677345000,
+      "functionalAccepted": 0.9775046653688416,
+      "nativeAccepted": 1.1554224038736998,
+      "healthBps": 10000,
+      "block": 27282350,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786717015000,
+      "functionalAccepted": 0.9775046653688416,
+      "nativeAccepted": 1.146148593013643,
+      "healthBps": 5000,
+      "block": 27286184,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786717025000,
+      "functionalAccepted": 0.9744635502018535,
+      "nativeAccepted": 1.146148593013643,
+      "healthBps": 10000,
+      "block": 27286185,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786814375000,
+      "functionalAccepted": 0.9744635502018535,
+      "nativeAccepted": 1.1576100789437793,
+      "healthBps": 5000,
+      "block": 27295567,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786814385000,
+      "functionalAccepted": 0.984208185703872,
+      "nativeAccepted": 1.1576100789437793,
+      "healthBps": 10000,
+      "block": 27295568,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786830115000,
+      "functionalAccepted": 0.984208185703872,
+      "nativeAccepted": 1.1691861797332173,
+      "healthBps": 5000,
+      "block": 27297079,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786830125000,
+      "functionalAccepted": 0.9846149693927644,
+      "nativeAccepted": 1.1691861797332173,
+      "healthBps": 10000,
+      "block": 27297080,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786841085000,
+      "functionalAccepted": 0.9846149693927644,
+      "nativeAccepted": 1.1808780415305493,
+      "healthBps": 5000,
+      "block": 27298142,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786841125000,
+      "functionalAccepted": 0.994461119086692,
+      "nativeAccepted": 1.1808780415305493,
+      "healthBps": 10000,
+      "block": 27298146,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786841755000,
+      "functionalAccepted": 0.994461119086692,
+      "nativeAccepted": 1.1926868219458546,
+      "healthBps": 5000,
+      "block": 27298206,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786841795000,
+      "functionalAccepted": 1.0044057302775589,
+      "nativeAccepted": 1.1926868219458546,
+      "healthBps": 5000,
+      "block": 27298210,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786841895000,
+      "functionalAccepted": 1.0044057302775589,
+      "nativeAccepted": 1.2046136901653133,
+      "healthBps": 5000,
+      "block": 27298220,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786841935000,
+      "functionalAccepted": 1.0144497875803347,
+      "nativeAccepted": 1.2046136901653133,
+      "healthBps": 5000,
+      "block": 27298224,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786843525000,
+      "functionalAccepted": 1.0144497875803347,
+      "nativeAccepted": 1.2166598270669666,
+      "healthBps": 10000,
+      "block": 27298377,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786843565000,
+      "functionalAccepted": 1.0245942854561378,
+      "nativeAccepted": 1.2166598270669666,
+      "healthBps": 10000,
+      "block": 27298381,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786851335000,
+      "functionalAccepted": 1.0245942854561378,
+      "nativeAccepted": 1.204493228796297,
+      "healthBps": 5000,
+      "block": 27299138,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786851375000,
+      "functionalAccepted": 1.0348402283106992,
+      "nativeAccepted": 1.204493228796297,
+      "healthBps": 10000,
+      "block": 27299142,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786889215000,
+      "functionalAccepted": 1.0348402283106992,
+      "nativeAccepted": 1.1924482965083338,
+      "healthBps": 5000,
+      "block": 27302779,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786889255000,
+      "functionalAccepted": 1.0451886305938063,
+      "nativeAccepted": 1.1924482965083338,
+      "healthBps": 10000,
+      "block": 27302783,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1786890115000,
+      "functionalAccepted": 1.0451886305938063,
+      "nativeAccepted": 1.1805238135432505,
+      "healthBps": 10000,
+      "block": 27302867,
+      "src": "native"
+    },
+    {
+      "time_ms": 1786890155000,
+      "functionalAccepted": 1.041693060206888,
+      "nativeAccepted": 1.1805238135432505,
+      "healthBps": 10000,
+      "block": 27302871,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787020975000,
+      "functionalAccepted": 1.041693060206888,
+      "nativeAccepted": 1.168718575407818,
+      "healthBps": 5000,
+      "block": 27315410,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787021025000,
+      "functionalAccepted": 1.0312761296048192,
+      "nativeAccepted": 1.168718575407818,
+      "healthBps": 10000,
+      "block": 27315415,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787062085000,
+      "functionalAccepted": 1.0312761296048192,
+      "nativeAccepted": 1.180405761161896,
+      "healthBps": 5000,
+      "block": 27319339,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787062125000,
+      "functionalAccepted": 1.0354772192898254,
+      "nativeAccepted": 1.180405761161896,
+      "healthBps": 10000,
+      "block": 27319343,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787091295000,
+      "functionalAccepted": 1.0354772192898254,
+      "nativeAccepted": 1.169568513156987,
+      "healthBps": 5000,
+      "block": 27322145,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787091345000,
+      "functionalAccepted": 1.0254257042648354,
+      "nativeAccepted": 1.169568513156987,
+      "healthBps": 10000,
+      "block": 27322149,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787156945000,
+      "functionalAccepted": 1.0254257042648354,
+      "nativeAccepted": 1.181264198288557,
+      "healthBps": 5000,
+      "block": 27328184,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787156985000,
+      "functionalAccepted": 1.0356799613074836,
+      "nativeAccepted": 1.181264198288557,
+      "healthBps": 10000,
+      "block": 27328188,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787192175000,
+      "functionalAccepted": 1.0356799613074836,
+      "nativeAccepted": 1.1817231482177362,
+      "healthBps": 5000,
+      "block": 27331277,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787192235000,
+      "functionalAccepted": 1.0460367609205585,
+      "nativeAccepted": 1.1817231482177362,
+      "healthBps": 10000,
+      "block": 27331282,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787233685000,
+      "functionalAccepted": 1.0460367609205585,
+      "nativeAccepted": 1.1909772668766287,
+      "healthBps": 5000,
+      "block": 27334960,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787233725000,
+      "functionalAccepted": 1.0564971285297642,
+      "nativeAccepted": 1.1909772668766287,
+      "healthBps": 10000,
+      "block": 27334964,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787265475000,
+      "functionalAccepted": 1.0670620998150617,
+      "nativeAccepted": 1.202887039545395,
+      "healthBps": 10000,
+      "block": 27337732,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787265675000,
+      "functionalAccepted": 1.0777327208132124,
+      "nativeAccepted": 1.202887039545395,
+      "healthBps": 10000,
+      "block": 27337750,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787334675000,
+      "functionalAccepted": 1.0777327208132124,
+      "nativeAccepted": 1.2149159099408489,
+      "healthBps": 5000,
+      "block": 27344265,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787334715000,
+      "functionalAccepted": 1.0885100480213443,
+      "nativeAccepted": 1.2149159099408489,
+      "healthBps": 10000,
+      "block": 27344269,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787443015000,
+      "functionalAccepted": 1.0885100480213443,
+      "nativeAccepted": 1.2270650690402576,
+      "healthBps": 5000,
+      "block": 27354638,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787443055000,
+      "functionalAccepted": 1.0993951485015578,
+      "nativeAccepted": 1.2270650690402576,
+      "healthBps": 10000,
+      "block": 27354642,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787443795000,
+      "functionalAccepted": 1.0993951485015578,
+      "nativeAccepted": 1.23933571973066,
+      "healthBps": 10000,
+      "block": 27354715,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787443835000,
+      "functionalAccepted": 1.1103890999865735,
+      "nativeAccepted": 1.23933571973066,
+      "healthBps": 10000,
+      "block": 27354719,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787523235000,
+      "functionalAccepted": 1.1103890999865735,
+      "nativeAccepted": 1.2517290769279668,
+      "healthBps": 5000,
+      "block": 27362434,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787523275000,
+      "functionalAccepted": 1.121492990986439,
+      "nativeAccepted": 1.2517290769279668,
+      "healthBps": 10000,
+      "block": 27362438,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787575845000,
+      "functionalAccepted": 1.121492990986439,
+      "nativeAccepted": 1.2642463676972462,
+      "healthBps": 5000,
+      "block": 27367531,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787575885000,
+      "functionalAccepted": 1.1327079208963036,
+      "nativeAccepted": 1.2642463676972462,
+      "healthBps": 10000,
+      "block": 27367535,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787627105000,
+      "functionalAccepted": 1.1327079208963036,
+      "nativeAccepted": 1.2768888313742188,
+      "healthBps": 5000,
+      "block": 27372503,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787627145000,
+      "functionalAccepted": 1.1440350001052666,
+      "nativeAccepted": 1.2768888313742188,
+      "healthBps": 10000,
+      "block": 27372507,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787627325000,
+      "functionalAccepted": 1.1440350001052666,
+      "nativeAccepted": 1.289657719687961,
+      "healthBps": 10000,
+      "block": 27372524,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787627385000,
+      "functionalAccepted": 1.1554753501063193,
+      "nativeAccepted": 1.289657719687961,
+      "healthBps": 10000,
+      "block": 27372528,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787627615000,
+      "functionalAccepted": 1.1554753501063193,
+      "nativeAccepted": 1.3025542968848407,
+      "healthBps": 10000,
+      "block": 27372550,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787627655000,
+      "functionalAccepted": 1.1670301036073825,
+      "nativeAccepted": 1.3025542968848407,
+      "healthBps": 10000,
+      "block": 27372554,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787664845000,
+      "functionalAccepted": 1.1787004046434562,
+      "nativeAccepted": 1.289528753915992,
+      "healthBps": 10000,
+      "block": 27376146,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787749975000,
+      "functionalAccepted": 1.1787004046434562,
+      "nativeAccepted": 1.3024240414551522,
+      "healthBps": 5000,
+      "block": 27384383,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787750045000,
+      "functionalAccepted": 1.190487408689891,
+      "nativeAccepted": 1.3024240414551522,
+      "healthBps": 10000,
+      "block": 27384390,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787771505000,
+      "functionalAccepted": 1.190487408689891,
+      "nativeAccepted": 1.2893998010406005,
+      "healthBps": 5000,
+      "block": 27386461,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787771575000,
+      "functionalAccepted": 1.2023922827767897,
+      "nativeAccepted": 1.2893998010406005,
+      "healthBps": 10000,
+      "block": 27386468,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1787926665000,
+      "functionalAccepted": 1.2023922827767897,
+      "nativeAccepted": 1.3022937990510064,
+      "healthBps": 5000,
+      "block": 27401504,
+      "src": "native"
+    },
+    {
+      "time_ms": 1787926745000,
+      "functionalAccepted": 1.2144162056045575,
+      "nativeAccepted": 1.3022937990510064,
+      "healthBps": 10000,
+      "block": 27401510,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1788406245000,
+      "functionalAccepted": 1.2144162056045575,
+      "nativeAccepted": 1.2892708610604966,
+      "healthBps": 5000,
+      "block": 27448146,
+      "src": "native"
+    },
+    {
+      "time_ms": 1788406285000,
+      "functionalAccepted": 1.2265603676606032,
+      "nativeAccepted": 1.2892708610604966,
+      "healthBps": 10000,
+      "block": 27448150,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1788443655000,
+      "functionalAccepted": 1.2265603676606032,
+      "nativeAccepted": 1.2763781524498916,
+      "healthBps": 5000,
+      "block": 27451768,
+      "src": "native"
+    },
+    {
+      "time_ms": 1788443715000,
+      "functionalAccepted": 1.2388259713372094,
+      "nativeAccepted": 1.2763781524498916,
+      "healthBps": 10000,
+      "block": 27451774,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1788666915000,
+      "functionalAccepted": 1.2388259713372094,
+      "nativeAccepted": 1.2636143709253926,
+      "healthBps": 5000,
+      "block": 27473422,
+      "src": "native"
+    },
+    {
+      "time_ms": 1788666965000,
+      "functionalAccepted": 1.2512142310505812,
+      "nativeAccepted": 1.2636143709253926,
+      "healthBps": 10000,
+      "block": 27473427,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1789274225000,
+      "functionalAccepted": 1.2512142310505812,
+      "nativeAccepted": 1.2509782272161387,
+      "healthBps": 5000,
+      "block": 27532468,
+      "src": "native"
+    },
+    {
+      "time_ms": 1789274285000,
+      "functionalAccepted": 1.2637263733610873,
+      "nativeAccepted": 1.2509782272161387,
+      "healthBps": 10000,
+      "block": 27532474,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1789965535000,
+      "functionalAccepted": 1.2637263733610873,
+      "nativeAccepted": 1.2384684449439771,
+      "healthBps": 5000,
+      "block": 27599348,
+      "src": "native"
+    },
+    {
+      "time_ms": 1789965575000,
+      "functionalAccepted": 1.276363637094698,
+      "nativeAccepted": 1.2384684449439771,
+      "healthBps": 10000,
+      "block": 27599352,
+      "src": "v4"
+    },
+    {
+      "time_ms": 1795836115000,
+      "functionalAccepted": 1.276363637094698,
+      "nativeAccepted": 1.2260837604945374,
+      "healthBps": 5000,
+      "block": 28168978,
+      "src": "native"
+    },
+    {
+      "time_ms": 1795836155000,
+      "functionalAccepted": 1.2891272734656452,
+      "nativeAccepted": 1.2260837604945374,
+      "healthBps": 10000,
+      "block": 28168982,
+      "src": "v4"
+    }
+  ]
+}

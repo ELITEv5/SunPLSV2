@@ -1,0 +1,10 @@
+{
+  "kind": "basefee",
+  "first_block": 27008995,
+  "count": 1167663,
+  "missing": 0,
+  "dtype": "uint64-le",
+  "zero_means": "not measured",
+  "rpc": "https://rpc.pulsechain.com",
+  "fetched_at": 1795916769
+}

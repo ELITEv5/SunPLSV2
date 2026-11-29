@@ -1,0 +1,11 @@
+# The RPC response cache: 88 MB, pure cache, rebuilt by any re-run against the
+# archive node. Everything it holds is already committed in derived form.
+data/rpc_cache.sqlite
+data/rpc_cache.sqlite-shm
+data/rpc_cache.sqlite-wal
+__pycache__/
+*.pyc
+# Generated pages. The published copies live at the repo root as
+# backtest-report.html and purchasing-power-limit.html.
+report.html
+report_standalone.html

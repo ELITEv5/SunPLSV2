@@ -1,0 +1,197 @@
+{
+ "meta": {
+  "grid_rows": 3244,
+  "proto_rows": 136,
+  "cr_measured_bps_min": 15452,
+  "cr_measured_bps_max": 15456,
+  "cr_used": 1.5455970588235293,
+  "thresholds": {
+   "mint": 1.5,
+   "redeem": 1.3,
+   "liq": 1.1
+  }
+ },
+ "budget": [
+  {
+   "label": "measured system CR",
+   "cr0": 1.5455970588235293,
+   "redeem_130": 0.18892081447963793,
+   "redeem_130_per_yr_1y": 0.18892081447963793,
+   "redeem_130_per_yr_3y": 0.059378065945753455,
+   "redeem_130_per_yr_5y": 0.035215071224029115,
+   "redeem_130_per_yr_10y": 0.017455193718145523,
+   "liq_110": 0.4050882352941174,
+   "liq_110_per_yr_1y": 0.4050882352941174,
+   "liq_110_per_yr_3y": 0.12004257791315043,
+   "liq_110_per_yr_5y": 0.0703867377781544,
+   "liq_110_per_yr_10y": 0.03459496315135535
+  },
+  {
+   "label": "fresh mint at the 150% floor",
+   "cr0": 1.5,
+   "redeem_130": 0.15384615384615374,
+   "redeem_130_per_yr_1y": 0.15384615384615374,
+   "redeem_130_per_yr_3y": 0.048856246288386806,
+   "redeem_130_per_yr_5y": 0.029033661071187877,
+   "redeem_130_per_yr_10y": 0.014412963773229759,
+   "liq_110": 0.36363636363636354,
+   "liq_110_per_yr_1y": 0.36363636363636354,
+   "liq_110_per_yr_3y": 0.10891823393038824,
+   "liq_110_per_yr_5y": 0.06399531281508364,
+   "liq_110_per_yr_10y": 0.03150148464027125
+  }
+ ],
+ "exposure": {
+  "V4 accepted index, final": {
+   "x": 1.2891272734656452,
+   "cr_from_measured": 1.1989483820851914,
+   "cr_from_floor_mint": 1.163577895584702,
+   "liquidates_floor_mint": false,
+   "redeemable_floor_mint": true
+  },
+  "V4 accepted index, peak": {
+   "x": 1.2891272734656452,
+   "cr_from_measured": 1.1989483820851914,
+   "cr_from_floor_mint": 1.163577895584702,
+   "liquidates_floor_mint": false,
+   "redeemable_floor_mint": true
+  },
+  "retail basket cost, 140d drift": {
+   "x": 1.323,
+   "cr_from_measured": 1.1682517451425014,
+   "cr_from_floor_mint": 1.1337868480725624,
+   "liquidates_floor_mint": false,
+   "redeemable_floor_mint": true
+  },
+  "retail basket cost, 15 Oct peak": {
+   "x": 14.9,
+   "cr_from_measured": 0.10373134622976707,
+   "cr_from_floor_mint": 0.10067114093959731,
+   "liquidates_floor_mint": true,
+   "redeemable_floor_mint": true
+  },
+  "what 0.25%/day PERMITS over 140d": {
+   "x": 1.418447874679252,
+   "cr_from_measured": 1.0896396592458706,
+   "cr_from_floor_mint": 1.0574939176663007,
+   "liquidates_floor_mint": true,
+   "redeemable_floor_mint": true
+  }
+ },
+ "runs": {
+  "deployed-style: k=0.5, 0.25%/day | bound off": {
+   "controller": {
+    "final_bias": 1.089976499475717,
+    "steps": 103,
+    "epochs": 141,
+    "skipped_stale": 0,
+    "skipped_health": 0,
+    "clamped_solvency": 0,
+    "frozen_solvency": 0,
+    "min_cr_bps": 14039.027665080454,
+    "peak_bias": 1.1009309454132645
+   },
+   "pp_hyp_final_rel": 0.8240791766093432,
+   "pp_hyp_common_final_rel": 0.7068339866881018,
+   "pp_wpls_common_final_rel": 0.755822102039514,
+   "floor_mint_cr_after": 1.3624832749495783,
+   "floor_mint_liquidated": false,
+   "floor_mint_redeemable": false
+  },
+  "deployed-style: k=0.5, 0.25%/day | bound on": {
+   "controller": {
+    "final_bias": 1.089976499475717,
+    "steps": 103,
+    "epochs": 141,
+    "skipped_stale": 0,
+    "skipped_health": 0,
+    "clamped_solvency": 0,
+    "frozen_solvency": 0,
+    "min_cr_bps": 14039.027665080454,
+    "peak_bias": 1.1009309454132645
+   },
+   "pp_hyp_final_rel": 0.8240791766093432,
+   "pp_hyp_common_final_rel": 0.7068339866881018,
+   "pp_wpls_common_final_rel": 0.755822102039514,
+   "floor_mint_cr_after": 1.3624832749495783,
+   "floor_mint_liquidated": false,
+   "floor_mint_redeemable": false
+  },
+  "aggressive: k=1.0, 2%/day | bound off": {
+   "controller": {
+    "final_bias": 1.111537809631309,
+    "steps": 65,
+    "epochs": 141,
+    "skipped_stale": 0,
+    "skipped_health": 0,
+    "clamped_solvency": 0,
+    "frozen_solvency": 0,
+    "min_cr_bps": 12338.637893569476,
+    "peak_bias": 1.2526504248945662
+   },
+   "pp_hyp_final_rel": 0.840380653501905,
+   "pp_hyp_common_final_rel": 0.7220482387561691,
+   "pp_wpls_common_final_rel": 0.755822102039514,
+   "floor_mint_cr_after": 1.1974609756957955,
+   "floor_mint_liquidated": false,
+   "floor_mint_redeemable": true
+  },
+  "aggressive: k=1.0, 2%/day | bound on": {
+   "controller": {
+    "final_bias": 1.111537809631309,
+    "steps": 55,
+    "epochs": 141,
+    "skipped_stale": 0,
+    "skipped_health": 0,
+    "clamped_solvency": 2,
+    "frozen_solvency": 13,
+    "min_cr_bps": 13649.999999999998,
+    "peak_bias": 1.1323076923076925
+   },
+   "pp_hyp_final_rel": 0.840380653501905,
+   "pp_hyp_common_final_rel": 0.7220482387561691,
+   "pp_wpls_common_final_rel": 0.755822102039514,
+   "floor_mint_cr_after": 1.324728260869565,
+   "floor_mint_liquidated": false,
+   "floor_mint_redeemable": false
+  },
+  "full tracking: k=1.0, no rate cap | bound off": {
+   "controller": {
+    "final_bias": 1.1270114725961606,
+    "steps": 57,
+    "epochs": 141,
+    "skipped_stale": 0,
+    "skipped_health": 0,
+    "clamped_solvency": 0,
+    "frozen_solvency": 0,
+    "min_cr_bps": 11540.704544499584,
+    "peak_bias": 1.339259656150411
+   },
+   "pp_hyp_final_rel": 0.8520795510848702,
+   "pp_hyp_common_final_rel": 0.7329668799270772,
+   "pp_wpls_common_final_rel": 0.755822102039514,
+   "floor_mint_cr_after": 1.1200217919739504,
+   "floor_mint_liquidated": false,
+   "floor_mint_redeemable": true
+  },
+  "full tracking: k=1.0, no rate cap | bound on": {
+   "controller": {
+    "final_bias": 1.1270114725961606,
+    "steps": 43,
+    "epochs": 141,
+    "skipped_stale": 0,
+    "skipped_health": 0,
+    "clamped_solvency": 4,
+    "frozen_solvency": 22,
+    "min_cr_bps": 13649.999999999998,
+    "peak_bias": 1.1323076923076925
+   },
+   "pp_hyp_final_rel": 0.8520795510848702,
+   "pp_hyp_common_final_rel": 0.7329668799270772,
+   "pp_wpls_common_final_rel": 0.755822102039514,
+   "floor_mint_cr_after": 1.324728260869565,
+   "floor_mint_liquidated": false,
+   "floor_mint_redeemable": false
+  }
+ }
+}

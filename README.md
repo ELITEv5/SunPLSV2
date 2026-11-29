@@ -655,6 +655,23 @@ the approach. Both, and they can be sized separately:
 Status: **no deployment change is proposed or justified by this work.** The fixes are in the simulator
 only; no deployed contract was touched.
 
+### The harness
+
+Source in [`backtest/`](backtest/) — stdlib-only Python 3.9, zero pip dependencies (it carries its own
+pure-Python keccak), read-only against chain. `backtest/README.md` has the module map, the re-run order and
+the data rules. Both pages above are generated from it by `build_report.py` and `build_note.py`.
+
+Committed alongside the source: the measured chain observations (`v4_events.jsonl`,
+`native_events.jsonl`, `protocol_8640.jsonl`, the state grids, and every block's basefee in
+`basefee.bin`) and every derived summary the two pages cite. Excluded: the 88 MB RPC response cache,
+which is pure cache and is rebuilt by any re-run.
+
+Before trusting any change to the model, re-run the gate:
+
+```sh
+cd backtest && python3 validate_exact.py   # must print 87/87 exact
+```
+
 ---
 
 ## Frontend Files

@@ -1,0 +1,18 @@
+{
+  "prev": {
+    "n": 87,
+    "exact_raw": 12,
+    "exact_accepted": 50,
+    "exact_smoothed_gas": 87,
+    "worst_raw_rel_err": 3.190172049117721e-05,
+    "first_mismatch": "blk 27062890 raw model 1002924326819961904 vs chain 1002956322852238395 (3.190e-05 rel)"
+  },
+  "same": {
+    "n": 87,
+    "exact_raw": 1,
+    "exact_accepted": 40,
+    "exact_smoothed_gas": 87,
+    "worst_raw_rel_err": 7.566994072555109e-06,
+    "first_mismatch": "blk 27009263 raw model 996820514945982259 vs chain 996820521657657898 (6.733e-09 rel)"
+  }
+}

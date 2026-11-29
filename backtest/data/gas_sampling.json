@@ -1,0 +1,63 @@
+{
+  "blocks": 1167369,
+  "period_mean_x": 1.8998507566356404,
+  "period_median_x": 1.10305294225761,
+  "period_p95_x": 2.709826924879853,
+  "period_max_x": 500.5093193008422,
+  "chain_smoothed_now_x": 2.8068866392260174,
+  "chain_rawgas_at_last_update_x": 1.433002841541066,
+  "updates": 87,
+  "ema_actual_cadence_x": 2.8068866392260174,
+  "ema_actual_matches_chain": true,
+  "cadences": {
+    "30min": {
+      "samples": 6629,
+      "ema_x": 1.5007233207938235,
+      "sample_mean_x": 1.9629489428959634,
+      "sample_median_x": 1.0946492438623987
+    },
+    "1h": {
+      "samples": 3315,
+      "ema_x": 1.558095260255841,
+      "sample_mean_x": 2.0687034243082136,
+      "sample_median_x": 1.098077741619227
+    },
+    "6h": {
+      "samples": 553,
+      "ema_x": 1.3398209752021377,
+      "sample_mean_x": 1.7205807240468525,
+      "sample_median_x": 1.0886204324641
+    },
+    "12h": {
+      "samples": 277,
+      "ema_x": 1.3145345195837863,
+      "sample_mean_x": 1.4896155371706166,
+      "sample_median_x": 1.0813368515939772
+    },
+    "daily": {
+      "samples": 139,
+      "ema_x": 1.3124353917992249,
+      "sample_mean_x": 1.6609824638465651,
+      "sample_median_x": 1.0800024544819515
+    },
+    "2day": {
+      "samples": 70,
+      "ema_x": 1.6237527809324248,
+      "sample_mean_x": 1.9881765605942845,
+      "sample_median_x": 1.053769970283925
+    },
+    "weekly": {
+      "samples": 20,
+      "ema_x": 1.157401622624091,
+      "sample_mean_x": 1.1848859043506135,
+      "sample_median_x": 1.0855937485867868
+    }
+  },
+  "index_contribution": {
+    "chain_smoothed": 0.5613773278452036,
+    "true_period_mean": 0.3799701513271281,
+    "true_period_median": 0.22061058845152204,
+    "hourly_ema": 0.31161905205116824,
+    "daily_ema": 0.26248707835984497
+  }
+}

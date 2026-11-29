@@ -1,0 +1,506 @@
+{
+  "mean_actual_gap_hours": 38.82958656330749,
+  "per_call_implied_halflife_days_at_actual_cadence": 10.643858644381416,
+  "grid_rows": 3244,
+  "per_call": {
+    "hourly": {
+      "updates": 3244,
+      "accepted": 1.13536678162115,
+      "raw": 1.1437781807032197,
+      "blockspace": 1.4910823088819773,
+      "market": 1.0497262554847302,
+      "depth": 1.06417804183233,
+      "capped_share": 0.22410604192355116,
+      "accepted_peak": 1.5387308725877205,
+      "blockspace_peak": 83.05202900642072
+    },
+    "every 6h": {
+      "updates": 541,
+      "accepted": 1.1313967457520424,
+      "raw": 1.1313967457520424,
+      "blockspace": 1.421625591718762,
+      "market": 1.0509364644083938,
+      "depth": 1.0667426041123316,
+      "capped_share": 0.3733826247689464,
+      "accepted_peak": 1.4118205090115472,
+      "blockspace_peak": 41.843552344266236
+    },
+    "every 12h": {
+      "updates": 271,
+      "accepted": 1.0953272445411064,
+      "raw": 1.0953272445411064,
+      "blockspace": 1.2470899076156823,
+      "market": 1.0493360097730688,
+      "depth": 1.0654371477718558,
+      "capped_share": 0.42066420664206644,
+      "accepted_peak": 1.3806528801842681,
+      "blockspace_peak": 38.867605498168835
+    },
+    "daily": {
+      "updates": 136,
+      "accepted": 1.21204106560443,
+      "raw": 1.150817971903723,
+      "blockspace": 1.5376647468645732,
+      "market": 1.046304532711574,
+      "depth": 1.061908023615447,
+      "capped_share": 0.7132352941176471,
+      "accepted_peak": 1.4234893458613764,
+      "blockspace_peak": 39.07925459245635
+    },
+    "every 2 days": {
+      "updates": 68,
+      "accepted": 1.0765986366298068,
+      "raw": 1.0765986366298068,
+      "blockspace": 1.1960480995855027,
+      "market": 1.0403509465382428,
+      "depth": 1.053121595243523,
+      "capped_share": 0.3235294117647059,
+      "accepted_peak": 1.1490637511643667,
+      "blockspace_peak": 1.824675263905497
+    },
+    "weekly": {
+      "updates": 20,
+      "accepted": 1.122879941306567,
+      "raw": 5.074040236210121,
+      "blockspace": 21.27364398573532,
+      "market": 1.0225591705539674,
+      "depth": 1.0257194271036758,
+      "capped_share": 0.65,
+      "accepted_peak": 1.122879941306567,
+      "blockspace_peak": 39.09869873729416
+    }
+  },
+  "time_ema": {
+    "hourly": {
+      "hl_1d": {
+        "updates": 3244,
+        "accepted": 1.1323868045853112,
+        "raw": 1.1323868045853112,
+        "blockspace": 1.4271663180759944,
+        "market": 1.0510281656734792,
+        "depth": 1.0663556867518014,
+        "capped_share": 0.09432799013563502,
+        "accepted_peak": 2.1161420443315415,
+        "blockspace_peak": 33.21306124436295
+      },
+      "hl_matched": {
+        "updates": 3244,
+        "accepted": 1.1257842790864385,
+        "raw": 1.1257842790864385,
+        "blockspace": 1.4309623979671375,
+        "market": 1.0423177850821443,
+        "depth": 1.0566617136503833,
+        "capped_share": 0.01757090012330456,
+        "accepted_peak": 1.747914303766124,
+        "blockspace_peak": 4.976798930698916
+      }
+    },
+    "every 6h": {
+      "hl_1d": {
+        "updates": 541,
+        "accepted": 1.1243319515347563,
+        "raw": 1.1243319515347563,
+        "blockspace": 1.3858547546944808,
+        "market": 1.051263693227704,
+        "depth": 1.0666388082619465,
+        "capped_share": 0.4731977818853974,
+        "accepted_peak": 1.3215415353833466,
+        "blockspace_peak": 63.72763844153868
+      },
+      "hl_matched": {
+        "updates": 541,
+        "accepted": 1.1746577262151838,
+        "raw": 1.1746577262151838,
+        "blockspace": 1.6754756902048917,
+        "market": 1.0422799320825578,
+        "depth": 1.056626538352956,
+        "capped_share": 0.12014787430683918,
+        "accepted_peak": 1.7631232361476845,
+        "blockspace_peak": 8.593007751330363
+      }
+    },
+    "every 12h": {
+      "hl_1d": {
+        "updates": 271,
+        "accepted": 1.097226594001987,
+        "raw": 1.097226594001987,
+        "blockspace": 1.2541107900785378,
+        "market": 1.0504152364843418,
+        "depth": 1.065595853481357,
+        "capped_share": 0.6568265682656826,
+        "accepted_peak": 1.260570615896166,
+        "blockspace_peak": 114.31559310510175
+      },
+      "hl_matched": {
+        "updates": 271,
+        "accepted": 1.2063956367162612,
+        "raw": 1.2063956367162612,
+        "blockspace": 1.8339408548765255,
+        "market": 1.0423675933656855,
+        "depth": 1.0566510709867045,
+        "capped_share": 0.2767527675276753,
+        "accepted_peak": 1.6494602760261479,
+        "blockspace_peak": 13.749638861632333
+      }
+    },
+    "daily": {
+      "hl_1d": {
+        "updates": 136,
+        "accepted": 1.0964206056310073,
+        "raw": 1.0964206056310073,
+        "blockspace": 1.2545303501772647,
+        "market": 1.0495870001009806,
+        "depth": 1.0641993388879054,
+        "capped_share": 0.8014705882352942,
+        "accepted_peak": 1.1874617764818507,
+        "blockspace_peak": 193.80328748339545
+      },
+      "hl_matched": {
+        "updates": 136,
+        "accepted": 1.3977736555183822,
+        "raw": 1.3260033309846593,
+        "blockspace": 2.4315727763912878,
+        "market": 1.0424931588867865,
+        "depth": 1.0567287803792178,
+        "capped_share": 0.5220588235294118,
+        "accepted_peak": 1.545556567454938,
+        "blockspace_peak": 25.85871622741329
+      }
+    },
+    "every 2 days": {
+      "hl_1d": {
+        "updates": 68,
+        "accepted": 1.0872693651671879,
+        "raw": 1.1049598240079657,
+        "blockspace": 1.3066161825648128,
+        "market": 1.0466554395248124,
+        "depth": 1.0624360292126955,
+        "capped_share": 0.7941176470588235,
+        "accepted_peak": 1.1129237660787856,
+        "blockspace_peak": 3.422912866777066
+      },
+      "hl_matched": {
+        "updates": 68,
+        "accepted": 1.0770187199252805,
+        "raw": 1.0770187199252805,
+        "blockspace": 1.1830645816958072,
+        "market": 1.0433968131399913,
+        "depth": 1.057617695825306,
+        "capped_share": 0.5588235294117647,
+        "accepted_peak": 1.1592202690085682,
+        "blockspace_peak": 1.9006427790999905
+      }
+    },
+    "weekly": {
+      "hl_1d": {
+        "updates": 20,
+        "accepted": 1.0528678613396,
+        "raw": 1.1157040700260663,
+        "blockspace": 1.3135231177131794,
+        "market": 1.0582510040205502,
+        "depth": 1.074247612188026,
+        "capped_share": 0.9,
+        "accepted_peak": 1.0528678613396,
+        "blockspace_peak": 377.18243476242765
+      },
+      "hl_matched": {
+        "updates": 20,
+        "accepted": 1.127364915977399,
+        "raw": 2.754430188942758,
+        "blockspace": 9.55447078927394,
+        "market": 1.0471653360657873,
+        "depth": 1.0616747416541368,
+        "capped_share": 0.8,
+        "accepted_peak": 1.127364915977399,
+        "blockspace_peak": 142.74223362117075
+      }
+    }
+  },
+  "per_day_cap": {
+    "hourly": {
+      "updates": 3244,
+      "accepted": 1.1256677148423981,
+      "raw": 1.1257842790864385,
+      "blockspace": 1.4309623979671375,
+      "market": 1.0423177850821443,
+      "depth": 1.0566617136503833,
+      "capped_share": 0.436498150431566,
+      "accepted_peak": 1.2859205632820472,
+      "blockspace_peak": 4.976798930698916
+    },
+    "every 6h": {
+      "updates": 541,
+      "accepted": 1.1746577262151838,
+      "raw": 1.1746577262151838,
+      "blockspace": 1.6754756902048917,
+      "market": 1.0422799320825578,
+      "depth": 1.056626538352956,
+      "capped_share": 0.46395563770794823,
+      "accepted_peak": 1.3683124785079959,
+      "blockspace_peak": 8.593007751330363
+    },
+    "every 12h": {
+      "updates": 271,
+      "accepted": 1.2134561392752392,
+      "raw": 1.2063956367162612,
+      "blockspace": 1.8339408548765255,
+      "market": 1.0423675933656855,
+      "depth": 1.0566510709867045,
+      "capped_share": 0.46494464944649444,
+      "accepted_peak": 1.4328232764321067,
+      "blockspace_peak": 13.749638861632333
+    },
+    "daily": {
+      "updates": 136,
+      "accepted": 1.400529509702575,
+      "raw": 1.3260033309846593,
+      "blockspace": 2.4315727763912878,
+      "market": 1.0424931588867865,
+      "depth": 1.0567287803792178,
+      "capped_share": 0.5073529411764706,
+      "accepted_peak": 1.5550318877892826,
+      "blockspace_peak": 25.85871622741329
+    },
+    "every 2 days": {
+      "updates": 68,
+      "accepted": 1.0770187199252805,
+      "raw": 1.0770187199252805,
+      "blockspace": 1.1830645816958072,
+      "market": 1.0433968131399913,
+      "depth": 1.057617695825306,
+      "capped_share": 0.14705882352941177,
+      "accepted_peak": 1.162392681759159,
+      "blockspace_peak": 1.9006427790999905
+    },
+    "weekly": {
+      "updates": 20,
+      "accepted": 1.6965173288854136,
+      "raw": 2.754430188942758,
+      "blockspace": 9.55447078927394,
+      "market": 1.0471653360657873,
+      "depth": 1.0616747416541368,
+      "capped_share": 0.4,
+      "accepted_peak": 1.6965173288854136,
+      "blockspace_peak": 142.74223362117075
+    }
+  },
+  "block_mean": {
+    "hourly": {
+      "updates": 3244,
+      "accepted": 1.130221231166737,
+      "raw": 1.130221231166737,
+      "blockspace": 1.4531471583686302,
+      "market": 1.0423177850821443,
+      "depth": 1.0566617136503833,
+      "capped_share": 0.016337854500616523,
+      "accepted_peak": 1.784442494557766,
+      "blockspace_peak": 5.183348616223698
+    },
+    "every 6h": {
+      "updates": 541,
+      "accepted": 1.1289007644028701,
+      "raw": 1.1289007644028701,
+      "blockspace": 1.4466908811433232,
+      "market": 1.0422799320825578,
+      "depth": 1.056626538352956,
+      "capped_share": 0.07763401109057301,
+      "accepted_peak": 1.5518170327691154,
+      "blockspace_peak": 5.154016132274989
+    },
+    "every 12h": {
+      "updates": 271,
+      "accepted": 1.1291898041720387,
+      "raw": 1.1291898041720387,
+      "blockspace": 1.447911692155413,
+      "market": 1.0423675933656855,
+      "depth": 1.0566510709867045,
+      "capped_share": 0.14391143911439114,
+      "accepted_peak": 1.418898066407034,
+      "blockspace_peak": 5.162459312276845
+    },
+    "daily": {
+      "updates": 136,
+      "accepted": 1.1297393187236557,
+      "raw": 1.1297393187236557,
+      "blockspace": 1.4502527150862699,
+      "market": 1.0424931588867865,
+      "depth": 1.0567287803792178,
+      "capped_share": 0.34558823529411764,
+      "accepted_peak": 1.3133284589326841,
+      "blockspace_peak": 5.148734186838637
+    },
+    "every 2 days": {
+      "updates": 68,
+      "accepted": 1.1296095234493526,
+      "raw": 1.1296095234493526,
+      "blockspace": 1.4460185993161687,
+      "market": 1.0433968131399913,
+      "depth": 1.057617695825306,
+      "capped_share": 0.6029411764705882,
+      "accepted_peak": 1.228561653887251,
+      "blockspace_peak": 5.0640382060108315
+    },
+    "weekly": {
+      "updates": 20,
+      "accepted": 1.1419233282692893,
+      "raw": 1.1415646376791622,
+      "blockspace": 1.490143032955963,
+      "market": 1.0471653360657873,
+      "depth": 1.0616747416541368,
+      "capped_share": 0.85,
+      "accepted_peak": 1.1534579073427165,
+      "blockspace_peak": 4.472451067265502
+    }
+  },
+  "trailing_median_7d": {
+    "hourly": {
+      "updates": 3244,
+      "accepted": 1.1011824322349721,
+      "raw": 1.1011824322349721,
+      "blockspace": 1.2797620352256929,
+      "market": 1.0498266211489227,
+      "depth": 1.0632484418256611,
+      "capped_share": 0.006473489519112207,
+      "accepted_peak": 1.2538361303467565,
+      "blockspace_peak": 2.280745939075605
+    },
+    "every 6h": {
+      "updates": 541,
+      "accepted": 1.1006218995201398,
+      "raw": 1.1006218995201398,
+      "blockspace": 1.276577619560343,
+      "market": 1.0499132602891965,
+      "depth": 1.0633526787309813,
+      "capped_share": 0.06839186691312385,
+      "accepted_peak": 1.252045911654113,
+      "blockspace_peak": 2.278297820839035
+    },
+    "every 12h": {
+      "updates": 271,
+      "accepted": 1.1006218995201398,
+      "raw": 1.1006218995201398,
+      "blockspace": 1.276577619560343,
+      "market": 1.0499132602891965,
+      "depth": 1.0633526787309813,
+      "capped_share": 0.23616236162361623,
+      "accepted_peak": 1.235801133274454,
+      "blockspace_peak": 2.278297820839035
+    },
+    "daily": {
+      "updates": 136,
+      "accepted": 1.1002294366322547,
+      "raw": 1.1006218995201398,
+      "blockspace": 1.276577619560343,
+      "market": 1.0499132602891965,
+      "depth": 1.0633526787309813,
+      "capped_share": 0.4117647058823529,
+      "accepted_peak": 1.1442620591039112,
+      "blockspace_peak": 2.278297820839035
+    },
+    "every 2 days": {
+      "updates": 68,
+      "accepted": 1.0893360758735195,
+      "raw": 1.0893360758735195,
+      "blockspace": 1.246412812033256,
+      "market": 1.0424993149386663,
+      "depth": 1.0576344687285046,
+      "capped_share": 0.6617647058823529,
+      "accepted_peak": 1.0995345849612235,
+      "blockspace_peak": 2.278297820839035
+    },
+    "weekly": {
+      "updates": 20,
+      "accepted": 1.060228187929055,
+      "raw": 1.0965063210176171,
+      "blockspace": 1.2172838208656893,
+      "market": 1.058315246580859,
+      "depth": 1.0743086455303392,
+      "capped_share": 0.85,
+      "accepted_peak": 1.060228187929055,
+      "blockspace_peak": 2.262010041531156
+    }
+  },
+  "trailing_median_30d": {
+    "hourly": {
+      "updates": 3244,
+      "accepted": 1.0626997668390665,
+      "raw": 1.0626997668390665,
+      "blockspace": 1.0873487082461657,
+      "market": 1.0498266211489227,
+      "depth": 1.0632484418256611,
+      "capped_share": 0.005856966707768188,
+      "accepted_peak": 1.1744004385250757,
+      "blockspace_peak": 1.8229177936239371
+    },
+    "every 6h": {
+      "updates": 541,
+      "accepted": 1.0626641680826374,
+      "raw": 1.0626641680826374,
+      "blockspace": 1.0867889623728302,
+      "market": 1.0499132602891965,
+      "depth": 1.0633526787309813,
+      "capped_share": 0.04621072088724584,
+      "accepted_peak": 1.1696282987625521,
+      "blockspace_peak": 1.822193027015158
+    },
+    "every 12h": {
+      "updates": 271,
+      "accepted": 1.0626641680826374,
+      "raw": 1.0626641680826374,
+      "blockspace": 1.0867889623728302,
+      "market": 1.0499132602891965,
+      "depth": 1.0633526787309813,
+      "capped_share": 0.12915129151291513,
+      "accepted_peak": 1.1696282987625521,
+      "blockspace_peak": 1.82179788480251
+    },
+    "daily": {
+      "updates": 136,
+      "accepted": 1.0626641680826374,
+      "raw": 1.0626641680826374,
+      "blockspace": 1.0867889623728302,
+      "market": 1.0499132602891965,
+      "depth": 1.0633526787309813,
+      "capped_share": 0.3014705882352941,
+      "accepted_peak": 1.1696282987625521,
+      "blockspace_peak": 1.8210695178363576
+    },
+    "every 2 days": {
+      "updates": 68,
+      "accepted": 1.0551503295479578,
+      "raw": 1.0551503295479578,
+      "blockspace": 1.0754840804054469,
+      "market": 1.0424993149386663,
+      "depth": 1.0576344687285046,
+      "capped_share": 0.5147058823529411,
+      "accepted_peak": 1.1245919493756709,
+      "blockspace_peak": 1.820585014775791
+    },
+    "weekly": {
+      "updates": 20,
+      "accepted": 1.0532081311219668,
+      "raw": 1.06609970640464,
+      "blockspace": 1.0652507478008046,
+      "market": 1.058315246580859,
+      "depth": 1.0743086455303392,
+      "capped_share": 0.85,
+      "accepted_peak": 1.0532081311219668,
+      "blockspace_peak": 1.8210695178363576
+    }
+  },
+  "spread_accepted_per_call": 0.13544242897462322,
+  "spread_accepted_time_ema": 0.32075493559310164,
+  "spread_gas_per_call": 20.077595886149815,
+  "spread_gas_time_ema": 8.371406207578133,
+  "spread_accepted_block_mean": 0.013022563866419201,
+  "spread_gas_block_mean": 0.04412443363979435,
+  "matched_half_life_days": 10.643854166666667,
+  "spread_accepted_median_7d": 0.04095424430591721,
+  "spread_gas_median_7d": 0.06247821436000356,
+  "peak_accepted_median_7d": 1.2538361303467565,
+  "spread_accepted_median_30d": 0.009491635717099767,
+  "spread_gas_median_30d": 0.022097960445361053,
+  "peak_accepted_median_30d": 1.1744004385250757,
+  "peak_accepted_per_call": 1.5387308725877205,
+  "peak_accepted_time_ema": 1.7631232361476845
+}

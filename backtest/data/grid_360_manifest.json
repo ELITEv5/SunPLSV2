@@ -1,0 +1,10 @@
+{
+  "kind": "grid",
+  "stride": 360,
+  "samples": 3244,
+  "missing": 0,
+  "from_block": 27008995,
+  "to_block": 28176475,
+  "rpc": "https://rpc.pulsechain.com",
+  "fetched_at": 1795916427
+}

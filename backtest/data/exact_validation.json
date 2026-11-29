@@ -1,0 +1,10 @@
+{
+  "n": 87,
+  "raw_exact": 87,
+  "acc_exact": 87,
+  "gas_exact": 87,
+  "live_eq_prev_block": 79,
+  "live_eq_same_block": 7,
+  "live_eq_neither": 1,
+  "mismatches": []
+}

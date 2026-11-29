@@ -1,0 +1,10 @@
+{
+  "fetched_at": 1795913361,
+  "rpc": "https://rpc.pulsechain.com",
+  "head_block": 28176329,
+  "from_block": 27008995,
+  "v4_events": 87,
+  "native_events": 86,
+  "v4_first_ts": 1783814515,
+  "v4_last_ts": 1795836155
+}

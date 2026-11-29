@@ -1,0 +1,50 @@
+[
+  {
+    "rule": "D. streak held across any staleness, measured health",
+    "policy": "hold",
+    "regime": "measured",
+    "final_bias_pct": 0.0,
+    "steps": 0,
+    "detail": "140 epochs, 131 stale"
+  },
+  {
+    "rule": "D. streak held across any staleness, keeper health",
+    "policy": "hold",
+    "regime": "keeper",
+    "final_bias_pct": 0.25031276057951857,
+    "steps": 3,
+    "detail": "140 epochs, 131 stale"
+  },
+  {
+    "rule": "D. streak expires after 3 stale epochs, measured health",
+    "policy": "expire",
+    "regime": "measured",
+    "final_bias_pct": 0.0,
+    "steps": 0,
+    "detail": "140 epochs, 131 stale"
+  },
+  {
+    "rule": "D. streak expires after 3 stale epochs, keeper health",
+    "policy": "expire",
+    "regime": "keeper",
+    "final_bias_pct": 0.501252085940096,
+    "steps": 2,
+    "detail": "140 epochs, 131 stale"
+  },
+  {
+    "rule": "D. confirmations must be consecutive fresh epochs, measured health",
+    "policy": "reset",
+    "regime": "measured",
+    "final_bias_pct": 0.0,
+    "steps": 0,
+    "detail": "140 epochs, 131 stale"
+  },
+  {
+    "rule": "D. confirmations must be consecutive fresh epochs, keeper health",
+    "policy": "reset",
+    "regime": "keeper",
+    "final_bias_pct": 0.0,
+    "steps": 0,
+    "detail": "140 epochs, 131 stale"
+  }
+]
