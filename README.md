@@ -33,8 +33,9 @@ SunPLS is inspired by RAI (Reflexer Finance) and improves upon its shortcomings:
 18. [Deployed Contracts](#deployed-contracts)
 19. [Compiling the Contracts](#compiling-the-contracts)
 20. [Security Model](#security-model)
-21. [Frontend Files](#frontend-files)
-22. [Acknowledgements](#acknowledgements)
+21. [Research — Purchasing-Power Backtest](#research--purchasing-power-backtest)
+22. [Frontend Files](#frontend-files)
+23. [Acknowledgements](#acknowledgements)
 
 ---
 
@@ -237,6 +238,8 @@ The oracle reads the PulseX SunPLS/WPLS AMM pair and produces a stored price sna
 | D | Frozen epoch — controller pauses rate adjustments |
 
 These modes ensure the system remains live even during oracle disruption. Deposits, repayments, and withdrawals are never blocked by a stale oracle.
+
+A separate **functional index oracle** (V4) is deployed as research only — it is not wired into the Controller. Its behaviour is measured in the [purchasing-power backtest](#research--purchasing-power-backtest).
 
 ---
 
@@ -605,6 +608,32 @@ See `DEPLOY.md` for the full deployment guide and recommended parameters.
 
 ---
 
+## Research — Purchasing-Power Backtest
+
+**Report:** https://elitev5.github.io/SunPLSV2/backtest-report.html
+**Live monitor:** https://elitev5.github.io/SunPLSV2/native-index-monitor.html
+
+The functional index oracle V4 (`0x3eE7E0E9c22DD8f3e7D2376515F1B0436B313D1f`) is **deployed as research only**. It is not referenced by the Controller, the Vault, or any other live contract, and nothing in this backtest changes that.
+
+The report answers one question from chain data: starting with 1,000 WPLS on 11 July, what could that position buy over time — holding WPLS, holding SunPLS, or holding SunPLS under a proposed index-tracking controller?
+
+Method and credibility gate:
+
+- Every counterfactual runs through an integer-exact Python port of the deployed V4. The port reproduces all **87** real on-chain `update()` transactions to the wei before any hypothetical is computed.
+- Historical gas and pool reserves are replayed from an archive node at pinned blocks. **Missing observations are skipped and counted, never interpolated.**
+- Purchasing power is measured independently of the oracle, as the cost of a fixed basket of on-chain activity priced through the real AMM pools, with entry and exit costs charged.
+
+What it found:
+
+- **Schedule dependence exceeds the signal.** The measured blockspace index varies 1.16x–2.81x purely with update cadence, and the single largest gas event in the window fell entirely inside a 67-day gap between manual updates.
+- **The reported dashboard adjustment and the chain-event replay disagree because they observe different streams, not because the rules differ.** Chain events never satisfy the 3-update confirmation gate; the dashboard's logging cadence does.
+- **The health gate is a liveness check, not a solvency check.**
+- **The three baskets disagree on whether the unit helped at all** — so the open design question is whose purchasing power SunPLS is meant to preserve. That is not yet decided, and until it is, the comparison has no fixed benchmark.
+
+Status: **no deployment change is proposed or justified by this work.**
+
+---
+
 ## Frontend Files
 
 Self-contained — no build step required. All ABIs are inlined in the HTML. Serve statically or open directly in a browser.
@@ -613,6 +642,8 @@ Self-contained — no build step required. All ABIs are inlined in the HTML. Ser
 |------|---------|
 | `index.html` | Main vault UI — deposit, mint, repay, withdraw, stability pool, rate engine, oracle |
 | `liquidations.html` | Dashboard — scan all vaults, liquidate (pool + auction), redeem, inspect any vault |
+| `native-index-monitor.html` | Research monitor — native + functional index oracles, policy readiness, observation log (export/import) |
+| `backtest-report.html` | Static report — reproducible purchasing-power backtest (no chain calls) |
 | `ethers.umd.min.js` | ethers.js v6 bundled — no CDN dependency |
 | `sunplslogo.png` | Protocol logo |
 

@@ -202,6 +202,7 @@
       flex-shrink: 0;
     }
     .about-btn:hover { background: rgba(167,139,250,.16); border-color: rgba(167,139,250,.6); }
+    a.about-btn { text-decoration: none; display: inline-block; }
 
     @media (max-width: 700px) {
       body { padding: 16px 12px; font-size: 13px; }
@@ -528,7 +529,10 @@
       <div class="sub">Live theoretical test &nbsp;·&nbsp; PulseChain &nbsp;·&nbsp; Native Index + Functional Index</div>
     </div>
   </div>
-  <button class="about-btn" onclick="openModal()">What is this? ↗</button>
+  <div style="display:flex;gap:8px;align-items:center;flex-shrink:0">
+    <a class="about-btn" href="https://elitev5.github.io/SunPLSV2/backtest-report.html" target="_blank" rel="noopener" title="Reproducible purchasing-power backtest of this oracle">Backtest report ↗</a>
+    <button class="about-btn" onclick="openModal()">What is this? ↗</button>
+  </div>
 </div>
 
 <!-- ── Policy Readiness — the TL;DR of everything below ── -->
