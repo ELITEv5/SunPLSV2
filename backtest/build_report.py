@@ -165,6 +165,7 @@ def main():
     smooth = load("smoothing.json")
     expiry = load("confirm_expiry.json")
     val = load("exact_validation.json")
+    obslog = load("obslog_reconciliation.json")
     evman = load("events_manifest.json")
     gman = load("grid_%d_manifest.json" % 360) if os.path.exists(
         os.path.join(D, "grid_360_manifest.json")) else {}
@@ -598,12 +599,35 @@ code{font-family:var(--mono);font-size:.86em;background:var(--surface2);padding:
       'landed an unusually dense burst of updates inside one still-fresh price-oracle window, '
       'which is the only reason a 3-in-a-row streak was ever reached.</p>')
     A('<p>The remaining difference between the rebuilt <code>%+.4f%%</code> and the dashboard\'s '
-      '<code>+0.1854%%</code> is not recoverable, and that is the finding: two of the three '
-      'inputs to the dashboard figure &mdash; the wall-clock time each row was written and the '
-      'health value read at refresh &mdash; exist only in that browser\'s <code>localStorage</code> '
+      '<code>+0.1854%%</code> could not be recovered from chain, because two of the three inputs '
+      'to the dashboard figure &mdash; the wall-clock time each row was written and the health '
+      'value read at refresh &mdash; existed only in that browser\'s <code>localStorage</code> '
       'and were never written to chain. A third, the anchor, is taken from the first row in the '
       'log, which predates V4 and belongs to the v3 oracle\'s baseline.</p>'
       % recon["B_dashboard_log"]["v4_final_bias_pct"])
+    A('<p><strong>Resolved 29 November 2026.</strong> The log was exported before it was lost '
+      '&mdash; %d rows spanning %s, now committed as <code>backtest/data/obs_log_export.json</code> '
+      '&mdash; and <code>reconcile_obslog.py</code> reproduces <code>+0.1854%%</code> from it '
+      'exactly. Doing so confirms the anchor was the cause: fed the stream the way the dashboard '
+      'fed it, with no <code>oracleAddress</code> filter, the controller anchors on a pre-V4 row '
+      'at <code>%.4f</code> and reports <code>%+.4f%%</code> in %d steps. Filtered to V4 rows only '
+      '&mdash; which is what the dashboard now does &mdash; the same stream anchors at '
+      '<code>%.4f</code> and gives <code>%+.4f%%</code> in %d steps. So the published figure was '
+      'inflated about %.1fx by the anchor bug, and <code>%+.4f%%</code> is the honest adjustment '
+      'for the dashboard\'s own observation stream. The health gate was never the binding '
+      'constraint on this stream: its longest run of 100%%-health observations is %d, against the '
+      '3 the gate requires.</p>'
+      % (obslog["rows_total"], "10 Jul &ndash; 29 Nov 2026",
+         obslog["variants"]["unfiltered"]["anchor_functional_accepted"],
+         obslog["variants"]["unfiltered"]["final_bias_pct"],
+         obslog["variants"]["unfiltered"]["steps"],
+         obslog["variants"]["v4_only"]["anchor_functional_accepted"],
+         obslog["variants"]["v4_only"]["final_bias_pct"],
+         obslog["variants"]["v4_only"]["steps"],
+         obslog["variants"]["unfiltered"]["final_bias_pct"]
+         / obslog["variants"]["v4_only"]["final_bias_pct"],
+         obslog["variants"]["v4_only"]["final_bias_pct"],
+         obslog["health"]["longest_consecutive_100pct_run"]))
     A('</div>')
 
     A('<h3>The specified rule</h3>')
@@ -1052,9 +1076,10 @@ code{font-family:var(--mono);font-size:.86em;background:var(--surface2);padding:
       '<li><strong>Log the three components and the raw index per update.</strong> This harness '
       'reconstructs them from archive state, which works, but it means every question about '
       'composition costs an archive sweep.</li>'
-      '<li><strong>Export the dashboard\'s <code>localStorage</code> observation log</strong> '
-      'before it is lost. It is the only copy of the stream that produced the +0.1854%% figure; '
-      'once exported, that figure becomes reproducible rather than merely explained.</li>'
+      '<li><strike>Export the dashboard\'s <code>localStorage</code> observation log before it '
+      'is lost.</strike> <strong>Done, 29 Nov 2026</strong> &mdash; and it changed the answer: '
+      '+0.1854%% reproduces exactly, and is an artifact of the anchor bug. The figure to carry '
+      'forward is +0.0443%%.</li>'
       '<li><strong>Market transmission stays the binding limit.</strong> No amount of keeper '
       'discipline answers it. It needs a SunPLS/WPLS market that trades, and until then every '
       'holder-benefit figure on this page is conditional on an assumption about P.</li>'

@@ -31,6 +31,7 @@ no transaction of any kind was sent while building this.
 | `fetch_samples.py` | reconstructs the missing history: block-stride grid, protocol state, every block's basefee |
 | `validate_replay.py`, `validate_exact.py` | proves the port reproduces the deployed contract |
 | `reconcile_confirm.py` | the dashboard-vs-event-replay reconciliation |
+| `reconcile_obslog.py` | reproduces the dashboard's +0.1854% from the recovered observation log, and shows it was the anchor bug |
 | `gas_sampling.py` | the gas leg under different sampling schedules |
 | `gasseries.py` | window statistics over the full per-block basefee series, including the long trailing medians |
 | `smoothing.py` | sampling vs smoothing: the deployed per-call filter, a time-denominated EMA, a block-mean input, and the trailing-median input |
@@ -51,7 +52,14 @@ python3 run_backtest.py
 python3 run_stress.py
 python3 smoothing.py             # sampling vs smoothing, incl. trailing-median input
 python3 solvency.py              # the collateral budget and the solvency bound
+python3 reconcile_obslog.py      # +0.1854% from data/obs_log_export.json
 ```
+
+`data/obs_log_export.json` is the dashboard's `localStorage` observation log,
+exported 2026-11-29 from the browser profile that accumulated it: 187 rows,
+2026-07-10 19:25 to 2026-11-29 02:33 UTC. It cannot be regenerated from chain —
+the wall-clock row times and the refresh-time health reads were never written
+there — so it is committed rather than treated as derivable.
 
 All outputs land in `data/` as JSON/JSONL with manifests recording the RPC
 endpoint, block range, fetch time and the count of missing observations.

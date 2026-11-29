@@ -1,0 +1,33 @@
+{
+ "source": "obs_log_export.json",
+ "exportedAt": "2026-11-29T15:21:58.938Z",
+ "rows_total": 187,
+ "rows_complete": 187,
+ "rows_v4": 174,
+ "span_ms": [
+  1783711518539,
+  1795919596020
+ ],
+ "variants": {
+  "unfiltered": {
+   "label": "as the dashboard did it (no oracleAddress filter)",
+   "rows": 187,
+   "anchor_functional_accepted": 0.9522216345945401,
+   "final_bias_pct": 0.18544274261402816,
+   "steps": 30
+  },
+  "v4_only": {
+   "label": "with the oracleAddress fix (V4 rows only)",
+   "rows": 174,
+   "anchor_functional_accepted": 1,
+   "final_bias_pct": 0.044284869405197824,
+   "steps": 26
+  }
+ },
+ "health": {
+  "rows_at_100pct": 104,
+  "rows": 174,
+  "longest_consecutive_100pct_run": 9,
+  "gate_requires": 3
+ }
+}
